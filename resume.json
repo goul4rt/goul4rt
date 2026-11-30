@@ -6,8 +6,6 @@
     "url": "https://ogoulart.dev/en/",
     "summary": "Senior software engineer in Brazil, working remotely (UTC-4). Seven years of web and mobile engineering, mostly in fintech and banking. On NTT DATA's cybersecurity squad: mobile security for banking apps, security architecture for AI infrastructure and LLM systems in production. Shipped NFC tap-to-pay with a Kotlin TurboModule and built a React Native app from scratch to 1M+ users.",
     "location": {
-      "city": "Cuiabá",
-      "region": "Mato Grosso",
       "countryCode": "BR"
     },
     "profiles": [

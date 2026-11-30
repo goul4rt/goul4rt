@@ -1,6 +1,6 @@
 # Aroldo Barros (goulart)
 
-> Senior software engineer based in Cuiabá, Brazil, working remotely (UTC-4). Seven years of web and mobile engineering, mostly in fintech and banking. Currently on NTT DATA's cybersecurity squad: mobile security for banking apps, security architecture for AI infrastructure, and LLM systems in production. Main stack: TypeScript, React Native, Node.js, Python.
+> Senior software engineer based in Brazil, working remotely (UTC-4). Seven years of web and mobile engineering, mostly in fintech and banking. Currently on NTT DATA's cybersecurity squad: mobile security for banking apps, security architecture for AI infrastructure, and LLM systems in production. Main stack: TypeScript, React Native, Node.js, Python.
 
 - GitHub: goul4rt. Also goes by "Goulart".
 - Languages: Portuguese (native), English (C1), Spanish (intermediate).
