@@ -1,0 +1,39 @@
+# Aroldo Barros (goulart)
+
+> Senior software engineer based in Cuiabá, Brazil, working remotely (UTC-4). Seven years of web and mobile engineering, mostly in fintech and banking. Currently on NTT DATA's cybersecurity squad: mobile security for banking apps, security architecture for AI infrastructure, and LLM systems in production. Main stack: TypeScript, React Native, Node.js, Python.
+
+- GitHub: goul4rt. Also goes by "Goulart".
+- Languages: Portuguese (native), English (C1), Spanish (intermediate).
+- Works remotely from Brazil. Overlaps with US Eastern hours.
+
+## Experience
+
+- NTT DATA, Senior Software Engineer (Aug 2025 to present): built an internal AI assistant that product owners and QA use in production to turn requests into triaged Jira tasks (LibreChat, LiteLLM, MCP); wrote its hybrid search as a Node MCP server on PostgreSQL (pgvector HNSW, full-text search and RRF), which cut input tokens per triage by 89% (916k to 102k); led an AI infrastructure and security architecture assessment for an energy company; delivered mobile security for banking apps (liveness, Play Integrity, App Attest, SSL pinning with mTLS, RASP); owns a security standard for MCP servers (OAuth 2.1 with PKCE).
+- Finaya, Senior Software Engineer (Dec 2024 to Aug 2025): NFC tap-to-pay in white-label fintech apps through a Kotlin TurboModule (React Native New Architecture); technical reference across 5 production apps with 500k+ users; RASP and biometric onboarding.
+- MaisTODOS, Senior Full-Stack Engineer (Jul 2024 to Dec 2024): digital banking app for lower-income people and small businesses, from concept to production, tuned for low-end Android phones.
+- Estuda.com, Senior Full-Stack Engineer & Consultant (Aug 2019 to Jul 2024): built the React Native app from scratch to 1M+ users; design system with 88% component reuse; bundle 25% smaller; JavaScript to TypeScript migration that took the production error rate to 0.081%; CI/CD that cut deploy time by 40%; payments with Pagar.me, Iugu, StoreKit and Google Play Billing.
+
+## Open source
+
+- [lgpd-skills](https://github.com/goul4rt/lgpd-skills): 19 Agent Skills for LGPD and ECA Digital compliance audits (Brazilian data-protection and child online safety laws). Installs in Claude Code, Codex, Gemini CLI, Cursor and OpenCode. 300+ stars.
+- [quick-guardrails-ia](https://github.com/goul4rt/quick-guardrails-ia): guardrails for AI coding agents: blocking CI gate, deterministic hooks, pinned supply chain, secret scanning, canary tests.
+- [mcp-discord](https://github.com/goul4rt/mcp-discord): MCP server for Discord with 80+ tools, standalone or as a discord.js plugin.
+- [gateway-triagem-agentes-ia](https://github.com/goul4rt/gateway-triagem-agentes-ia): plan-then-execute gateway for AI agent actions with policies as code, human approval by risk tier and an audit trail; contained 11 of 11 attacks in its adversarial test suite.
+- [radar](https://github.com/goul4rt/radar): topic hub for RSS, X and Google News sources, served as RSS, JSON and MCP.
+- [content-takedown](https://github.com/goul4rt/content-takedown): agent skill with a content takedown runbook (DMCA, trademark, doxxing, NCII, deepfakes).
+
+## Products
+
+- [Delfus](https://delfus.app): AI security bot for Discord communities, built and run solo. Anti-scam pipeline with OCR, perceptual hashing, LLM analysis and speech-to-text (3,000+ scams blocked in one month); an admin agent driven by plain-language requests through MCP tool calling, behind a deterministic policy guard; Node.js, PostgreSQL, Redis, BullMQ, sharding, LiteLLM with spend caps, Prometheus and Grafana. Running on 350+ servers with 1.29M+ members.
+
+## Education
+
+- Postgraduate studies in Software Architecture, Data Science and Cybersecurity, PUCPR (2025 to 2026)
+- B.Sc. in Computer Science, UFMT (2020 to 2024)
+- IT technician, IFMT (2017 to 2019)
+
+## Links
+
+- [Structured resume (JSON Resume)](https://raw.githubusercontent.com/goul4rt/goul4rt/main/resume.json)
+- [Website](https://ogoulart.dev/en/)
+- [LinkedIn](https://www.linkedin.com/in/aroldo-barros)

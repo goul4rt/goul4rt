@@ -1,0 +1,203 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Aroldo Barros",
+    "label": "Senior Software Engineer · Mobile security · AI agents",
+    "url": "https://ogoulart.dev/en/",
+    "summary": "Senior software engineer in Brazil, working remotely (UTC-4). Seven years of web and mobile engineering, mostly in fintech and banking. On NTT DATA's cybersecurity squad: mobile security for banking apps, security architecture for AI infrastructure and LLM systems in production. Shipped NFC tap-to-pay with a Kotlin TurboModule and built a React Native app from scratch to 1M+ users.",
+    "location": {
+      "city": "Cuiabá",
+      "region": "Mato Grosso",
+      "countryCode": "BR"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "goul4rt",
+        "url": "https://github.com/goul4rt"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "aroldo-barros",
+        "url": "https://www.linkedin.com/in/aroldo-barros"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "NTT DATA",
+      "position": "Senior Software Engineer",
+      "startDate": "2025-08",
+      "summary": "Cybersecurity squad: mobile security for banking apps, AI security architecture and LLM systems in production.",
+      "highlights": [
+        "Built the AI assistant that product owners and QA use in production to turn requests into triaged Jira tasks (LibreChat, LiteLLM, MCP), with per-person spend caps and a Jira server limited to create, edit, comment and link.",
+        "Wrote its hybrid search as a Node MCP server on PostgreSQL (pgvector HNSW, full-text search, RRF). Cut input tokens per triage by 89% (916k to 102k) and model calls from 19 to 4; eval-driven, at 97% on an answer key of real requests.",
+        "Led an AI infrastructure and security architecture assessment for an energy company and designed the target architecture: LLM gateway as control plane, agent identity, audit trail and a kill switch.",
+        "Delivered mobile security for banking apps: liveness bridge, Play Integrity and App Attest, SSL pinning with mTLS and RASP; app attestation with a phased rollout and kill switch.",
+        "Owns a security standard for MCP servers (OAuth 2.1 with PKCE, session binding, tool-definition fingerprints)."
+      ]
+    },
+    {
+      "name": "Finaya",
+      "position": "Senior Software Engineer",
+      "startDate": "2024-12",
+      "endDate": "2025-08",
+      "highlights": [
+        "Brought NFC tap-to-pay to white-label fintech apps with a Kotlin TurboModule (React Native New Architecture) over the native payment SDK.",
+        "Technical reference across 5 production apps with 500k+ users; mentored engineers and defined the contract between native Android and React Native.",
+        "Implemented RASP (root/jailbreak detection, anti-hooking) and biometric onboarding on Android and iOS."
+      ]
+    },
+    {
+      "name": "MaisTODOS",
+      "position": "Senior Full-Stack Engineer",
+      "startDate": "2024-07",
+      "endDate": "2024-12",
+      "highlights": [
+        "Led a digital banking app for lower-income people and small businesses from concept to production (Node.js, TypeScript).",
+        "Performance work so the app ran well on the low-end phones most of its users had."
+      ]
+    },
+    {
+      "name": "Estuda.com",
+      "position": "Senior Full-Stack Engineer & Consultant",
+      "startDate": "2019-08",
+      "endDate": "2024-07",
+      "highlights": [
+        "Built the React Native app from scratch and led its architecture for five years; the app reached 1M+ users on Android and iOS.",
+        "Design system with 88% component reuse; mobile bundle 25% smaller with custom Metro build profiles.",
+        "Migrated JavaScript to TypeScript with Jest, React Testing Library and Detox, taking the production error rate to 0.081%; CI/CD with Fastlane, Bitrise and GitHub Actions cut deploy time by 40%.",
+        "Payments: web checkout on Pagar.me and Iugu, in-app purchases on StoreKit and Google Play."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "PUCPR",
+      "studyType": "Postgraduate",
+      "area": "Software Architecture, Data Science and Cybersecurity",
+      "startDate": "2025",
+      "endDate": "2026"
+    },
+    {
+      "institution": "UFMT",
+      "studyType": "B.Sc.",
+      "area": "Computer Science",
+      "startDate": "2020",
+      "endDate": "2024"
+    },
+    {
+      "institution": "IFMT",
+      "studyType": "Technical degree",
+      "area": "Information Technology",
+      "startDate": "2017",
+      "endDate": "2019"
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI & agents",
+      "keywords": [
+        "LLM agents",
+        "tool calling",
+        "MCP servers",
+        "hybrid RAG",
+        "pgvector",
+        "eval-driven development",
+        "LiteLLM",
+        "LangGraph",
+        "Claude Code",
+        "prompt injection defenses"
+      ]
+    },
+    {
+      "name": "Mobile",
+      "keywords": [
+        "React Native",
+        "New Architecture",
+        "TurboModules",
+        "Kotlin",
+        "Expo",
+        "NFC",
+        "app attestation",
+        "RASP",
+        "mTLS"
+      ]
+    },
+    {
+      "name": "Backend & web",
+      "keywords": [
+        "TypeScript",
+        "Node.js",
+        "Python",
+        "React",
+        "Next.js",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Security & quality",
+      "keywords": [
+        "OWASP LLM Top 10",
+        "MITRE ATLAS",
+        "OAuth 2.1",
+        "Jest",
+        "Playwright",
+        "GitHub Actions"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Portuguese",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "C1"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Delfus",
+      "url": "https://delfus.app",
+      "description": "AI security bot for Discord communities, built and run solo. 350+ servers, 1.29M+ members.",
+      "highlights": [
+        "Anti-scam pipeline with OCR, perceptual hashing, LLM analysis and speech-to-text; 3,000+ scams blocked in one month.",
+        "Admin agent driven by plain-language requests through MCP tool calling, behind a deterministic policy guard.",
+        "LiteLLM routing with spend caps, tracked in Prometheus and Grafana; sharding, Redis and BullMQ."
+      ]
+    },
+    {
+      "name": "lgpd-skills",
+      "url": "https://github.com/goul4rt/lgpd-skills",
+      "description": "19 Agent Skills for LGPD and ECA Digital compliance audits. 300+ stars."
+    },
+    {
+      "name": "quick-guardrails-ia",
+      "url": "https://github.com/goul4rt/quick-guardrails-ia",
+      "description": "Guardrails for AI coding agents: blocking CI gate, deterministic hooks, pinned supply chain, canary tests."
+    },
+    {
+      "name": "mcp-discord",
+      "url": "https://github.com/goul4rt/mcp-discord",
+      "description": "MCP server for Discord with 80+ tools."
+    },
+    {
+      "name": "gateway-triagem-agentes-ia",
+      "url": "https://github.com/goul4rt/gateway-triagem-agentes-ia",
+      "description": "Plan-then-execute gateway for AI agent actions; contained 11 of 11 attacks in its adversarial suite."
+    }
+  ],
+  "meta": {
+    "lastModified": "2026-11-30"
+  }
+}
