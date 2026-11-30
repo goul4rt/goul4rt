@@ -2,7 +2,7 @@ name: Update Profile with Celebrations
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Roda todo dia à meia-noite
+    - cron: "0 3 * * *" # meia-noite em Brasília (03:00 UTC)
   
   workflow_dispatch: # Permite execução manual
   

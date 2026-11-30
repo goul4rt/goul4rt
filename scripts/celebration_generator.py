@@ -3,7 +3,7 @@
 Script para gerar README.md com decorações comemorativas
 """
 
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 TEMPLATE = Path(__file__).parent / "README.template.md"
@@ -46,7 +46,7 @@ CELEBRATIONS = {
         'footer': '\n\n<div align="center">\n  <h3>🇧🇷 Independence Day! 🇧🇷</h3>\n  <p>Coding with pride Brazilian! 💚💛</p>\n</div>\n'
     },
     'carnaval': {
-        'dates': [(2, 12), (2, 13), (2, 14)],  # Datas aproximadas - variam
+        'dates': [],  # calculadas a cada ano por carnival_dates()
         'header': '🎭🎊 <h3 align="center">Happy Carnival! 🎉🎺</h3>\n<div align="center"><h4>🎵 It\'s time to code and samba! 🎵</h4></div>',
         'theme': 'radical',
         'gif_url': 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXZxZmZ1ZnJ5bnV5OGNkb3NjdnN5bnl5ZnJ5Y3lmcnlmcnlmcnlmcnkmZXA9djFfaW50ZXJuYWxfZ2lmX2J5X2lkJmN0PWc/l0MYt5jPR6QX5pnqM/giphy.gif',
@@ -129,10 +129,27 @@ DEFAULT_THEME = 'tokyonight'
 DEFAULT_GIF = 'https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDhsNDM1YWt5OHYzbTVoamRyMW1kZzJncTJobXA2c2Q4Y2VpMXVnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/82nxC1u2BC8VU1wiZq/giphy.gif'
 
 
+def carnival_dates(year):
+    """Sábado a terça de Carnaval: a terça cai 47 dias antes da Páscoa"""
+    a, b, c = year % 19, year // 100, year % 100
+    d, e = b // 4, b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month = (h + l - 7 * m + 114) // 31
+    day = (h + l - 7 * m + 114) % 31 + 1
+    tuesday = date(year, month, day) - timedelta(days=47)
+    return [((tuesday - timedelta(days=n)).month, (tuesday - timedelta(days=n)).day) for n in range(3, -1, -1)]
+
+
 def get_current_celebration():
     """Retorna a celebração atual baseada na data de hoje"""
     now = datetime.now()
     current_date = (now.month, now.day)
+    CELEBRATIONS['carnaval']['dates'] = carnival_dates(now.year)
     
     for celebration_name, celebration_data in CELEBRATIONS.items():
         if current_date in celebration_data['dates']:
