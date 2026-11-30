@@ -1,6 +1,6 @@
 <div align="center">
 
-# Aroldo Barros · goulart
+# Aroldo Barros
 
 **Senior Software Engineer · mobile security for banks · AI agents in production**
 
