@@ -44,7 +44,7 @@ Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I 
 | **AI security** | Prompt injection defenses, MCP security (OAuth 2.1), human approval, OWASP Top 10 for LLM |
 | **Web & backend** | TypeScript, Node.js, Python, Next.js, PostgreSQL, Redis, BullMQ |
 
-<p align="right"><sub>The short version. The full list is in <a href="https://github.com/goul4rt/goul4rt/blob/main/resume.json">resume.json</a>.</sub></p>
+<p align="right"><sub>The short version. Full list in <a href="https://github.com/goul4rt/goul4rt/blob/main/resume.json">resume.json</a> · plain-text profile for AI tools in <a href="https://raw.githubusercontent.com/goul4rt/goul4rt/main/llms.txt">llms.txt</a></sub></p>
 
 <br clear="both">
 
@@ -53,6 +53,4 @@ Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
 </picture>
-
-<p align="right"><sub>Plain-text profile for AI tools: <a href="https://raw.githubusercontent.com/goul4rt/goul4rt/main/llms.txt">llms.txt</a> · <a href="https://raw.githubusercontent.com/goul4rt/goul4rt/main/resume.json">resume.json</a></sub></p>
 {{FOOTER}}
