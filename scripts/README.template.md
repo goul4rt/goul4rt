@@ -5,9 +5,6 @@
 
 **Senior Software Engineer · mobile security for banks · AI agents in production**
 
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=App+attestation+and+RASP+for+banking+apps;AI+agents+with+guardrails+that+don't+trust+the+model;NFC+tap-to-pay+in+React+Native;Agent+Skills+for+LGPD+(300%2B+stars)" alt="App attestation and RASP for banking apps · AI agents with guardrails that don't trust the model · NFC tap-to-pay in React Native · Agent Skills for LGPD (300+ stars)" />
-
 </div>
 
 ###
