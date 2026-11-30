@@ -11,7 +11,7 @@
 
 <img align="right" height="120" src="{{GIF}}" alt="" />
 
-I've been building web and mobile apps for seven years, most of them in fintech and banking. At NTT DATA I'm on the cybersecurity squad: liveness, app attestation and RASP in banking apps, security architecture for AI infrastructure, and an internal AI assistant that product owners and QA use every day to turn loose requests into Jira tasks, built eval-first and with 89% fewer input tokens per triage.
+I've been building web and mobile apps for seven years, most of them in fintech and banking. At NTT DATA I'm on the cybersecurity squad: liveness, app attestation and RASP in banking apps, security architecture for AI infrastructure, and an AI assistant in production built on MCP servers, hybrid RAG and an LLM gateway.
 
 Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I built Estuda.com's React Native app from scratch to 1M+ users.
 
