@@ -9,7 +9,7 @@
 
 ###
 
-<img align="right" height="170" src="{{GIF}}" alt="" />
+<img align="right" height="120" src="{{GIF}}" alt="" />
 
 I've been building web and mobile apps for seven years, most of them in fintech and banking. At NTT DATA I'm on the cybersecurity squad: liveness, app attestation and RASP in banking apps, security architecture for AI infrastructure, and an internal AI assistant that product owners and QA use every day to turn loose requests into Jira tasks, built eval-first and with 89% fewer input tokens per triage.
 

@@ -8,7 +8,7 @@
 
 ###
 
-<img align="right" height="170" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDhsNDM1YWt5OHYzbTVoamRyMW1kZzJncTJobXA2c2Q4Y2VpMXVnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/82nxC1u2BC8VU1wiZq/giphy.gif" alt="" />
+<img align="right" height="120" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDhsNDM1YWt5OHYzbTVoamRyMW1kZzJncTJobXA2c2Q4Y2VpMXVnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/82nxC1u2BC8VU1wiZq/giphy.gif" alt="" />
 
 I've been building web and mobile apps for seven years, most of them in fintech and banking. At NTT DATA I'm on the cybersecurity squad: liveness, app attestation and RASP in banking apps, security architecture for AI infrastructure, and an internal AI assistant that product owners and QA use every day to turn loose requests into Jira tasks, built eval-first and with 89% fewer input tokens per triage.
 
