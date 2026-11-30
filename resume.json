@@ -188,11 +188,6 @@
       "name": "mcp-discord",
       "url": "https://github.com/goul4rt/mcp-discord",
       "description": "MCP server for Discord with 80+ tools."
-    },
-    {
-      "name": "gateway-triagem-agentes-ia",
-      "url": "https://github.com/goul4rt/gateway-triagem-agentes-ia",
-      "description": "Plan-then-execute gateway for AI agent actions; contained 11 of 11 attacks in its adversarial suite."
     }
   ],
   "meta": {
