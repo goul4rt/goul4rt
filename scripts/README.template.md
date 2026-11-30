@@ -38,12 +38,13 @@ Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I 
 
 | Area | What I use |
 |---|---|
-| **Mobile** | React Native (New Architecture, TurboModules, JSI, Hermes), Expo, Kotlin, Swift, Objective-C, native bridges, Reanimated, MMKV |
-| **Payments & mobile security** | NFC tap-to-pay, Apple Pay and Google Pay provisioning, Play Integrity, App Attest, RASP, SSL pinning, mTLS, Keystore and Secure Enclave, liveness |
-| **AI** | LLM agents, tool calling, MCP servers, hybrid RAG (pgvector, full text, RRF), Voyage embeddings, evals, LiteLLM, LangGraph, LangChain, Claude and OpenAI APIs, multimodal pipelines (OCR, pHash, vision, speech-to-text), Claude Code |
-| **AI security** | Prompt injection defenses, MCP security (OAuth 2.1, PKCE), LLM gateway as control plane, human approval, kill switch, OWASP Top 10 for LLM, MITRE ATLAS |
-| **Web & backend** | TypeScript, React, Next.js, Node.js, Express, Python, Go, GraphQL, Prisma, PostgreSQL, MongoDB, MySQL, Redis, BullMQ, Module Federation |
-| **Infra & quality** | AWS, Docker, Kubernetes, Terraform, GitHub Actions, Fastlane, Bitrise, Jest, Detox, Maestro, Playwright, Sentry, Prometheus, Grafana |
+| **Mobile** | React Native (New Architecture, TurboModules), Kotlin, Swift, native bridges, Expo |
+| **Payments & mobile security** | NFC tap-to-pay, App Attest, Play Integrity, RASP, SSL pinning, mTLS |
+| **AI** | LLM agents, MCP servers, hybrid RAG (pgvector), evals, LiteLLM, LangGraph, multimodal (OCR, vision, speech-to-text) |
+| **AI security** | Prompt injection defenses, MCP security (OAuth 2.1), human approval, OWASP Top 10 for LLM |
+| **Web & backend** | TypeScript, Node.js, Python, Next.js, PostgreSQL, Redis, BullMQ |
+
+<p align="right"><sub>The short version. The full list is in <a href="https://github.com/goul4rt/goul4rt/blob/main/resume.json">resume.json</a>.</sub></p>
 
 <br clear="both">
 
