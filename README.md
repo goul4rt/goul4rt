@@ -14,8 +14,6 @@ I've been building web and mobile apps for seven years, most of them in fintech 
 
 Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I built Estuda.com's React Native app from scratch to 1M+ users.
 
-<br clear="both">
-
 ### 🤖 AI in production and open source
 
 | Project | What it does |
