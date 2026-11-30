@@ -94,58 +94,98 @@
   ],
   "skills": [
     {
-      "name": "AI & agents",
+      "name": "Mobile",
+      "keywords": [
+        "React Native",
+        "Expo",
+        "Kotlin",
+        "Swift",
+        "Objective-C",
+        "native bridges",
+        "Reanimated",
+        "MMKV"
+      ]
+    },
+    {
+      "name": "Payments & mobile security",
+      "keywords": [
+        "NFC tap-to-pay",
+        "Apple Pay and Google Pay provisioning",
+        "Play Integrity",
+        "App Attest",
+        "RASP",
+        "SSL pinning",
+        "mTLS",
+        "Keystore and Secure Enclave",
+        "liveness"
+      ]
+    },
+    {
+      "name": "AI",
       "keywords": [
         "LLM agents",
         "tool calling",
         "MCP servers",
         "hybrid RAG",
-        "pgvector",
-        "eval-driven development",
+        "Voyage embeddings",
+        "evals",
         "LiteLLM",
         "LangGraph",
-        "Claude Code",
-        "prompt injection defenses"
+        "LangChain",
+        "Claude and OpenAI APIs",
+        "multimodal pipelines",
+        "Claude Code"
       ]
     },
     {
-      "name": "Mobile",
+      "name": "AI security",
       "keywords": [
-        "React Native",
-        "New Architecture",
-        "TurboModules",
-        "Kotlin",
-        "Expo",
-        "NFC",
-        "app attestation",
-        "RASP",
-        "mTLS"
+        "Prompt injection defenses",
+        "MCP security",
+        "LLM gateway as control plane",
+        "human approval",
+        "kill switch",
+        "OWASP Top 10 for LLM",
+        "MITRE ATLAS"
       ]
     },
     {
-      "name": "Backend & web",
+      "name": "Web & backend",
       "keywords": [
         "TypeScript",
-        "Node.js",
-        "Python",
         "React",
         "Next.js",
+        "Node.js",
+        "Express",
+        "Python",
+        "Go",
+        "GraphQL",
+        "Prisma",
         "PostgreSQL",
+        "MongoDB",
+        "MySQL",
         "Redis",
         "BullMQ",
-        "AWS",
-        "Docker"
+        "Module Federation"
       ]
     },
     {
-      "name": "Security & quality",
+      "name": "Infra & quality",
       "keywords": [
-        "OWASP LLM Top 10",
-        "MITRE ATLAS",
-        "OAuth 2.1",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "GitHub Actions",
+        "Fastlane",
+        "Bitrise",
         "Jest",
+        "Detox",
+        "Maestro",
         "Playwright",
-        "GitHub Actions"
+        "Sentry",
+        "Prometheus",
+        "Grafana"
       ]
     }
   ],

@@ -31,13 +31,18 @@ Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I 
 ### 💻 Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Ckotlin%2Cnodejs%2Cpy%2Cnextjs%2Cpostgres%2Credis%2Caws%2Cdocker%2Cgithubactions&theme=dark">
-  <img alt="" src="https://skillicons.dev/icons?i=ts%2Creact%2Ckotlin%2Cnodejs%2Cpy%2Cnextjs%2Cpostgres%2Credis%2Caws%2Cdocker%2Cgithubactions&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Ckotlin%2Cswift%2Cnodejs%2Cpy%2Cnextjs%2Cgraphql%2Cpostgres%2Cmongodb%2Credis%2Caws%2Cdocker%2Ckubernetes%2Cgithubactions&theme=dark">
+  <img alt="" src="https://skillicons.dev/icons?i=ts%2Creact%2Ckotlin%2Cswift%2Cnodejs%2Cpy%2Cnextjs%2Cgraphql%2Cpostgres%2Cmongodb%2Credis%2Caws%2Cdocker%2Ckubernetes%2Cgithubactions&theme=light">
 </picture>
 
-**Mobile** · React Native (New Architecture, TurboModules), Kotlin, NFC, app attestation, RASP, mTLS<br>
-**AI** · MCP servers, Claude Code, LiteLLM, RAG with pgvector, evals<br>
-**Backend** · TypeScript, Node.js, Python, Next.js, PostgreSQL, Redis, AWS, Docker
+| Area | What I use |
+|---|---|
+| **Mobile** | React Native (New Architecture, TurboModules, JSI, Hermes), Expo, Kotlin, Swift, Objective-C, native bridges, Reanimated, MMKV |
+| **Payments & mobile security** | NFC tap-to-pay, Apple Pay and Google Pay provisioning, Play Integrity, App Attest, RASP, SSL pinning, mTLS, Keystore and Secure Enclave, liveness |
+| **AI** | LLM agents, tool calling, MCP servers, hybrid RAG (pgvector, full text, RRF), Voyage embeddings, evals, LiteLLM, LangGraph, LangChain, Claude and OpenAI APIs, multimodal pipelines (OCR, pHash, vision, speech-to-text), Claude Code |
+| **AI security** | Prompt injection defenses, MCP security (OAuth 2.1, PKCE), LLM gateway as control plane, human approval, kill switch, OWASP Top 10 for LLM, MITRE ATLAS |
+| **Web & backend** | TypeScript, React, Next.js, Node.js, Express, Python, Go, GraphQL, Prisma, PostgreSQL, MongoDB, MySQL, Redis, BullMQ, Module Federation |
+| **Infra & quality** | AWS, Docker, Kubernetes, Terraform, GitHub Actions, Fastlane, Bitrise, Jest, Detox, Maestro, Playwright, Sentry, Prometheus, Grafana |
 
 <br clear="both">
 
