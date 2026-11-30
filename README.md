@@ -20,17 +20,14 @@ Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I 
 
 <br clear="both">
 
-### 🤖 AI work you can open
+### 🤖 AI in production and open source
 
-| Repo | What it does |
+| Project | What it does |
 |---|---|
-| [**lgpd-skills**](https://github.com/goul4rt/lgpd-skills) ⭐ 300+ | 19 Agent Skills that run LGPD and ECA Digital audits inside the codebase: data mapping, DPIA, data-subject requests, the breach deadline. Works in Claude Code, Codex, Gemini CLI, Cursor and OpenCode. |
-| [**quick-guardrails-ia**](https://github.com/goul4rt/quick-guardrails-ia) | Guardrails for coding agents that work even when the agent misbehaves: a CI gate that blocks the merge, deterministic hooks, pinned skills and MCP servers, secret scanning and a canary per gate. |
-| [**mcp-discord**](https://github.com/goul4rt/mcp-discord) | MCP server for Discord with 80+ tools. Runs standalone or as a plugin inside a discord.js bot. It came out of Delfus, where it was already in production. |
-| [**gateway-triagem-agentes-ia**](https://github.com/goul4rt/gateway-triagem-agentes-ia) | Plan-then-execute gateway for agent actions: policies as code, human approval by risk tier, audit trail. Blocked 11 of 11 attacks in its adversarial test suite. |
-| [**radar**](https://github.com/goul4rt/radar) | Groups RSS, X and Google News sources by topic and serves them as RSS, JSON and MCP. Live at [radarrss.ogoulart.dev](https://radarrss.ogoulart.dev). |
-| [**content-takedown**](https://github.com/goul4rt/content-takedown) | Agent skill with a takedown runbook: DMCA, trademark, doxxing, NCII and deepfakes, with the right channel for each. |
-| [**Delfus**](https://delfus.app) · private | The Discord security bot I run on my own: OCR, perceptual hashing and an LLM catch scams before anyone clicks (3,000+ in one month), and an admin agent behind a deterministic policy guard. 350+ servers, 1.29M+ members. |
+| [**Delfus**](https://delfus.app) · in production | Discord security bot I run on my own. OCR, perceptual hashing and an LLM catch scams before anyone clicks (3,000+ in one month); an admin agent works behind a deterministic policy guard. 350+ servers, 1.29M+ members. Its MCP server is open source: [mcp-discord](https://github.com/goul4rt/mcp-discord). |
+| [**lgpd-skills**](https://github.com/goul4rt/lgpd-skills) ⭐ 300+ | 19 Agent Skills that run LGPD audits inside the codebase. Works in Claude Code, Codex, Gemini CLI, Cursor and OpenCode. |
+| [**quick-guardrails-ia**](https://github.com/goul4rt/quick-guardrails-ia) | Guardrails for coding agents that hold even when the agent misbehaves: CI gate that blocks the merge, deterministic hooks, pinned supply chain. |
+| [**gateway-triagem-agentes-ia**](https://github.com/goul4rt/gateway-triagem-agentes-ia) | Plan-then-execute gateway for agent actions with human approval by risk tier. Blocked 11 of 11 attacks in its adversarial suite. |
 
 ### 🛠️ How I build with agents
 
