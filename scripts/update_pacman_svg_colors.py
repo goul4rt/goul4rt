@@ -8,7 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict
 
-from celebration_generator import DEFAULT_THEME, CELEBRATIONS, get_current_celebration
+from celebration_generator import DEFAULT_THEME, CELEBRATIONS, get_current_key
 from pacman_themes import (
     BASE_GAME_THEME_COLORS,
     PacmanPalette,
@@ -62,18 +62,8 @@ def _apply_palette_to_file(svg_path: Path, base_palette: PacmanPalette, target_p
 
 
 def _resolve_active_theme(reference_date: datetime | None = None) -> str:
-    celebration = get_current_celebration() if reference_date is None else None
-
-    if reference_date is not None:
-        month_day = (reference_date.month, reference_date.day)
-        for celebration_data in CELEBRATIONS.values():
-            if month_day in celebration_data["dates"]:
-                return celebration_data["theme"]
-
-    if celebration:
-        return celebration["theme"]
-
-    return DEFAULT_THEME
+    key = get_current_key(reference_date.date() if reference_date else None)
+    return CELEBRATIONS[key]["theme"] if key else DEFAULT_THEME
 
 
 def main() -> None:

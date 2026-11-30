@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="150" viewBox="0 0 830 150" role="img" aria-label="Happy São João. Let's code to the sound of forró">
+<title>Happy São João. Let's code to the sound of forró</title>
+<style>
+.fall{animation:fall cubic-bezier(.37,0,.63,1) infinite}
+.rise{animation:rise cubic-bezier(.37,0,.63,1) infinite}
+.fly{animation:fly cubic-bezier(.37,0,.63,1) infinite}
+.bob{animation:bob cubic-bezier(.37,0,.63,1) infinite alternate}
+.sway{animation:sway cubic-bezier(.37,0,.63,1) infinite alternate}
+.tw{animation:tw cubic-bezier(.37,0,.63,1) infinite}
+.flap{animation:flap cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:center}
+.rocket{animation:rocket cubic-bezier(.22,1,.36,1) infinite}
+.burst{animation:burst cubic-bezier(.22,1,.36,1) infinite}
+.flag{animation:flag cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:top center}
+.float{animation:float 4.2s cubic-bezier(.37,0,.63,1) infinite alternate}
+.clink{animation:clink 1.6s cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.lub{animation-name:beat;animation-timing-function:cubic-bezier(.37,0,.63,1);animation-iteration-count:infinite;transform-box:fill-box;transform-origin:center}
+.in{animation:in .9s cubic-bezier(.22,1,.36,1) both}
+.shift{animation:shift 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(185px)}}
+@keyframes rise{from{transform:translateY(185px)}to{transform:translateY(-35px)}}
+@keyframes fly{from{transform:translateX(-80px)}to{transform:translateX(910px)}}
+@keyframes bob{from{transform:translateY(-8px)}to{transform:translateY(8px)}}
+@keyframes sway{from{transform:translateX(-12px) rotate(-10deg)}to{transform:translateX(12px) rotate(10deg)}}
+@keyframes tw{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes flap{from{transform:scale(1,1)}to{transform:scale(1,.45)}}
+@keyframes rocket{0%{transform:translateY(var(--h));opacity:1}30%{transform:translateY(0);opacity:1}31%,100%{opacity:0}}
+@keyframes burst{0%,30%{transform:scale(0);opacity:0}31%{transform:scale(.15);opacity:1}75%{transform:translateY(4px) scale(1);opacity:.9}100%{transform:translateY(12px) scale(1.08);opacity:0}}
+@keyframes flag{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+@keyframes float{from{transform:translateY(-6px) rotate(-4deg)}to{transform:translateY(6px) rotate(4deg)}}
+@keyframes clink{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes shift{from{opacity:0}to{opacity:.55}}
+@keyframes hero{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoom{from{opacity:0;transform:scale(3)}to{opacity:1;transform:scale(1)}}
+@keyframes sub{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes chin{from{fill-opacity:0}to{fill-opacity:1}}
+@keyframes breathe{from{transform:scale(.985)}to{transform:scale(1.015)}}
+@keyframes beat{0%{transform:scale(1)}14%{transform:scale(1.07)}28%{transform:scale(1)}42%{transform:scale(1.04)}70%,100%{transform:scale(1)}}
+@keyframes flip{0%,78%{transform:scaleY(1)}84%,94%{transform:scaleY(-1)}100%{transform:scaleY(1)}}
+@keyframes tilt{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes flicker{0%,40%,44%,47%,100%{opacity:1}42%{opacity:.25}45%{opacity:.55}}
+@keyframes shine{0%{transform:translateX(-200px)}35%,100%{transform:translateX(1030px)}}
+@keyframes gA{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(-4px,1px)}90%{opacity:.9;transform:translate(3px,-1px)}93%{opacity:.9;transform:translate(-2px,0)}95%{opacity:0}}
+@keyframes gB{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(4px,-1px)}90%{opacity:.9;transform:translate(-3px,1px)}93%{opacity:.9;transform:translate(2px,0)}95%{opacity:0}}
+@keyframes jit{0%,86%,95%,100%{transform:none}88%{transform:skewX(-8deg)}91%{transform:skewX(6deg) translateX(2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.hero{animation:hero .8s cubic-bezier(.34,1.56,.64,1) 0.25s both;transform-box:view-box;transform-origin:415px 59px}
+.lp{animation:tilt 2.4s cubic-bezier(.37,0,.63,1) 1.25s infinite alternate;transform-box:view-box;transform-origin:415px 59px}
+.sub{animation:sub .6s cubic-bezier(.22,1,.36,1) 0.45s both}
+.pop{animation:pop .6s cubic-bezier(.34,1.56,.64,1) 0.65s both;transform-box:fill-box;transform-origin:center}
+.shine{animation:shine 6s cubic-bezier(.22,1,.36,1) 1.65s infinite}
+@keyframes wave{0%{fill:#ffcc4d}50%{fill:#ffffff}100%{fill:#ffcc4d}}
+
+.spark{animation-name:spark;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-iteration-count:infinite}
+.fire{animation:fire .35s cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+@keyframes spark{from{transform:translate(0,0);opacity:1}to{transform:translate(var(--dx),-95px);opacity:0}}
+@keyframes fire{from{transform:scale(1,1) skewX(-3deg)}to{transform:scale(1.07,.9) skewX(3deg)}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1206"/><stop offset="1" stop-color="#5a2a0c"/></linearGradient>
+<linearGradient id="bg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1206"/><stop offset="1" stop-color="#5a2a0c"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe259"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
+<filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+<clipPath id="r"><rect width="830" height="150" rx="14"/></clipPath>
+<clipPath id="hz"><rect width="830" height="114"/></clipPath>
+<clipPath id="tc"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800">Happy São João</text></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="830" height="150" fill="url(#bg)"/><rect width="830" height="150" fill="url(#bg2)" class="shift"/>
+<g class="in"></g>
+<g class="in"></g>
+<g class="in"><path d="M0 6 Q415.0 22 830 6" stroke="#e8d3b0" stroke-width="1.5" fill="none"/><g transform="translate(20,6.8)"><polygon points="-8,0 8,0 0,13" fill="#ff4d4d" class="flag" style="animation-duration:1.69s;animation-delay:-0.62s"/></g><g transform="translate(60,8.1)"><polygon points="-8,0 8,0 0,13" fill="#ffcc4d" class="flag" style="animation-duration:2.30s;animation-delay:-1.43s"/></g><g transform="translate(100,9.4)"><polygon points="-8,0 8,0 0,13" fill="#4dd2ff" class="flag" style="animation-duration:1.85s;animation-delay:-1.36s"/></g><g transform="translate(140,10.5)"><polygon points="-8,0 8,0 0,13" fill="#7dff6b" class="flag" style="animation-duration:2.28s;animation-delay:-0.98s"/></g><g transform="translate(180,11.4)"><polygon points="-8,0 8,0 0,13" fill="#ff8c42" class="flag" style="animation-duration:1.56s;animation-delay:-1.66s"/></g><g transform="translate(220,12.2)"><polygon points="-8,0 8,0 0,13" fill="#c77dff" class="flag" style="animation-duration:1.44s;animation-delay:-0.17s"/></g><g transform="translate(260,12.9)"><polygon points="-8,0 8,0 0,13" fill="#ff4d4d" class="flag" style="animation-duration:2.23s;animation-delay:-1.18s"/></g><g transform="translate(300,13.4)"><polygon points="-8,0 8,0 0,13" fill="#ffcc4d" class="flag" style="animation-duration:1.61s;animation-delay:-1.84s"/></g><g transform="translate(340,13.7)"><polygon points="-8,0 8,0 0,13" fill="#4dd2ff" class="flag" style="animation-duration:2.23s;animation-delay:-0.19s"/></g><g transform="translate(380,13.9)"><polygon points="-8,0 8,0 0,13" fill="#7dff6b" class="flag" style="animation-duration:1.83s;animation-delay:-0.06s"/></g><g transform="translate(420,14.0)"><polygon points="-8,0 8,0 0,13" fill="#ff8c42" class="flag" style="animation-duration:1.48s;animation-delay:-1.86s"/></g><g transform="translate(460,13.9)"><polygon points="-8,0 8,0 0,13" fill="#c77dff" class="flag" style="animation-duration:1.54s;animation-delay:-1.61s"/></g><g transform="translate(500,13.7)"><polygon points="-8,0 8,0 0,13" fill="#ff4d4d" class="flag" style="animation-duration:1.58s;animation-delay:-1.89s"/></g><g transform="translate(540,13.3)"><polygon points="-8,0 8,0 0,13" fill="#ffcc4d" class="flag" style="animation-duration:1.58s;animation-delay:-1.14s"/></g><g transform="translate(580,12.7)"><polygon points="-8,0 8,0 0,13" fill="#4dd2ff" class="flag" style="animation-duration:2.02s;animation-delay:-1.71s"/></g><g transform="translate(620,12.0)"><polygon points="-8,0 8,0 0,13" fill="#7dff6b" class="flag" style="animation-duration:1.65s;animation-delay:-1.76s"/></g><g transform="translate(660,11.2)"><polygon points="-8,0 8,0 0,13" fill="#ff8c42" class="flag" style="animation-duration:1.87s;animation-delay:-0.79s"/></g><g transform="translate(700,10.2)"><polygon points="-8,0 8,0 0,13" fill="#c77dff" class="flag" style="animation-duration:1.80s;animation-delay:-1.11s"/></g><g transform="translate(740,9.1)"><polygon points="-8,0 8,0 0,13" fill="#ff4d4d" class="flag" style="animation-duration:2.22s;animation-delay:-1.48s"/></g><g transform="translate(780,7.8)"><polygon points="-8,0 8,0 0,13" fill="#ffcc4d" class="flag" style="animation-duration:1.83s;animation-delay:-1.45s"/></g><g transform="translate(820,6.4)"><polygon points="-8,0 8,0 0,13" fill="#4dd2ff" class="flag" style="animation-duration:1.85s;animation-delay:-1.49s"/></g><g transform="translate(402,68)"><g class="tw" style="animation-duration:1.70s;animation-delay:-1.64s"><circle r="1.7" fill="#ffcc4d"/></g></g><g transform="translate(690,138)"><g class="tw" style="animation-duration:2.90s;animation-delay:-1.21s"><circle r="2.2" fill="#ffcc4d"/></g></g><g transform="translate(368,64)"><g class="tw" style="animation-duration:2.09s;animation-delay:-2.19s"><circle r="3.1" fill="#ffcc4d"/></g></g><g transform="translate(343,131)"><g class="tw" style="animation-duration:2.67s;animation-delay:-0.13s"><circle r="2.6" fill="#ffcc4d"/></g></g><g transform="translate(79,94)"><g class="tw" style="animation-duration:2.16s;animation-delay:-0.01s"><circle r="2.2" fill="#ffcc4d"/></g></g><g transform="translate(372,133)"><g class="tw" style="animation-duration:1.76s;animation-delay:-1.03s"><circle r="1.8" fill="#ffcc4d"/></g></g><g transform="translate(769,71)"><g class="tw" style="animation-duration:2.29s;animation-delay:-2.64s"><circle r="1.8" fill="#ffcc4d"/></g></g><g transform="translate(491,45)"><g class="tw" style="animation-duration:3.19s;animation-delay:-2.42s"><circle r="2.3" fill="#ffcc4d"/></g></g></g>
+<g transform="translate(72,134)"><text x="0" y="0" font-size="22" text-anchor="middle" dominant-baseline="middle">🪵</text><g transform="translate(0,-14)"><circle r="1.7" fill="#ff8c42" style="--dx:-11px;animation-duration:1.58s;animation-delay:-0.39s" class="spark"/><circle r="1.5" fill="#fff1b8" style="--dx:1px;animation-duration:2.31s;animation-delay:-0.64s" class="spark"/><circle r="1.9" fill="#ffcc4d" style="--dx:-23px;animation-duration:2.15s;animation-delay:-0.66s" class="spark"/><circle r="1.6" fill="#ff8c42" style="--dx:-18px;animation-duration:2.20s;animation-delay:-0.32s" class="spark"/><circle r="2.0" fill="#ffcc4d" style="--dx:-21px;animation-duration:2.00s;animation-delay:-1.35s" class="spark"/><circle r="1.8" fill="#fff1b8" style="--dx:-5px;animation-duration:1.50s;animation-delay:-0.91s" class="spark"/><circle r="1.4" fill="#ffcc4d" style="--dx:2px;animation-duration:1.91s;animation-delay:-1.04s" class="spark"/><circle r="1.2" fill="#ff8c42" style="--dx:-23px;animation-duration:2.11s;animation-delay:-0.63s" class="spark"/><circle r="1.7" fill="#ffcc4d" style="--dx:16px;animation-duration:2.26s;animation-delay:-0.65s" class="spark"/></g><g transform="translate(0,-16)"><g class="fire"><text x="0" y="-2" font-size="34" text-anchor="middle" dominant-baseline="middle">🔥</text></g></g></g><g transform="translate(760,0)"><g class="sway" style="animation-duration:3.40s;animation-delay:-0.00s"><g class="rise" style="animation-duration:16.00s;animation-delay:-4.00s"><text x="0" y="0" font-size="24" text-anchor="middle" dominant-baseline="middle">🏮</text></g></g></g><g transform="translate(700,0)"><g class="sway" style="animation-duration:3.00s;animation-delay:-1.00s"><g class="rise" style="animation-duration:21.00s;animation-delay:-13.00s"><text x="0" y="0" font-size="16" text-anchor="middle" dominant-baseline="middle">🏮</text></g></g></g>
+
+<g class="hero"><g class="lp"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#ffcc4d"><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.40s both">H</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.44s both">a</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.47s both">p</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.51s both">p</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.54s both">y</tspan> <tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.61s both">S</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.65s both">ã</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.68s both">o</tspan> <tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.75s both">J</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.79s both">o</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.82s both">ã</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.86s both">o</tspan></text>
+<g clip-path="url(#tc)"><g class="shine"><rect y="0" width="160" height="150" fill="url(#gl)" transform="skewX(-20)"/></g></g></g></g>
+<text class="sub" x="415.0" y="105.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#ffe3c4">Let's code to the sound of forró</text>
+</g></svg>

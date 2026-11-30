@@ -6,6 +6,8 @@ Script para gerar README.md com decorações comemorativas
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+import festive
+
 TEMPLATE = Path(__file__).parent / "README.template.md"
 
 # Decorações para cada data comemorativa
@@ -32,7 +34,7 @@ CELEBRATIONS = {
         'footer': '\n\n<div align="center">\n  <h3>🎊 Happy New Year! 🎊</h3>\n  <p>Here\'s to another year of amazing code! 🚀</p>\n</div>\n'
     },
     'programador': {
-        'dates': [(9, 13)],  # 13 de setembro - Dia do Programador
+        'dates': [],  # 256º dia do ano, calculado por programmer_day()
         'header': '💻🚀 <h3 align="center">Happy Programmer\'s Day! 👨‍💻👩‍💻</h3>\n<div align="center"><h4>🎯 Celebrating the art of coding! 🎯</h4></div>',
         'theme': 'synthwave',
         'gif_url': 'https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3o2czVqNjdzOTh4cnFidzk2a2Y1ZXZ1OWl3c2N0ZWdlNnpwdWM2dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zOvBKUUEERdNm/giphy.gif',
@@ -145,30 +147,65 @@ def carnival_dates(year):
     return [((tuesday - timedelta(days=n)).month, (tuesday - timedelta(days=n)).day) for n in range(3, -1, -1)]
 
 
-def get_current_celebration():
-    """Retorna a celebração atual baseada na data de hoje"""
-    now = datetime.now()
-    current_date = (now.month, now.day)
-    CELEBRATIONS['carnaval']['dates'] = carnival_dates(now.year)
-    
-    for celebration_name, celebration_data in CELEBRATIONS.items():
-        if current_date in celebration_data['dates']:
-            return celebration_data
-    
+def programmer_day(year):
+    """256º dia do ano: 13/09, ou 12/09 em ano bissexto"""
+    d = date(year, 1, 1) + timedelta(days=255)
+    return (d.month, d.day)
+
+
+def dates_for(key, year):
+    if key == 'carnaval':
+        return carnival_dates(year)
+    if key == 'programador':
+        return [programmer_day(year)]
+    return CELEBRATIONS[key]['dates']
+
+
+def today():
+    return datetime.now().date()
+
+
+def get_current_key(day=None):
+    """Chave da data comemorativa de hoje, ou None"""
+    day = day or today()
+    for key in CELEBRATIONS:
+        if (day.month, day.day) in dates_for(key, day.year):
+            return key
     return None
 
 
-def generate_readme():
-    """Monta o README a partir do template, com a faixa comemorativa do dia se houver"""
-    c = get_current_celebration() or {}
+def get_current_celebration():
+    """Retorna a celebração atual baseada na data de hoje"""
+    key = get_current_key()
+    return CELEBRATIONS[key] if key else None
+
+
+def next_dates(day):
+    """Próxima ocorrência de cada data (hoje conta), para a contagem regressiva"""
+    out = {}
+    for key in CELEBRATIONS:
+        options = [date(y, m, d) for y in (day.year, day.year + 1) for m, d in dates_for(key, y)]
+        future = [o for o in options if o >= day]
+        if future:
+            out[key] = min(future)
+    return out
+
+
+def generate_readme(day=None):
+    """Monta o README a partir do template, com os enfeites da data comemorativa se houver"""
+    day = day or today()
+    key = get_current_key(day)
+    c = CELEBRATIONS[key] if key else {}
     readme = TEMPLATE.read_text(encoding='utf-8')
-    for key, value in {
-        '{{BANNER}}': c.get('header', ''),
+    for k, value in {
+        '{{BANNER}}': festive.banner_html(key) if key else '',
+        '{{COUNTDOWN}}': '' if key else festive.countdown_line(day, next_dates(day)),
+        '{{EMOJI}}': festive.heading_emoji(key),
         '{{FOOTER}}': c.get('footer', ''),
         '{{THEME}}': c.get('theme', DEFAULT_THEME),
         '{{GIF}}': c.get('gif_url', DEFAULT_GIF),
     }.items():
-        readme = readme.replace(key, value)
+        readme = readme.replace(k, value)
     return readme.lstrip('\n')
 
 

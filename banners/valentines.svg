@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="150" viewBox="0 0 830 150" role="img" aria-label="Happy Valentine's Day. console.log(&quot;I ❤️ code&quot;)">
+<title>Happy Valentine's Day. console.log(&quot;I ❤️ code&quot;)</title>
+<style>
+.fall{animation:fall cubic-bezier(.37,0,.63,1) infinite}
+.rise{animation:rise cubic-bezier(.37,0,.63,1) infinite}
+.fly{animation:fly cubic-bezier(.37,0,.63,1) infinite}
+.bob{animation:bob cubic-bezier(.37,0,.63,1) infinite alternate}
+.sway{animation:sway cubic-bezier(.37,0,.63,1) infinite alternate}
+.tw{animation:tw cubic-bezier(.37,0,.63,1) infinite}
+.flap{animation:flap cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:center}
+.rocket{animation:rocket cubic-bezier(.22,1,.36,1) infinite}
+.burst{animation:burst cubic-bezier(.22,1,.36,1) infinite}
+.flag{animation:flag cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:top center}
+.float{animation:float 4.2s cubic-bezier(.37,0,.63,1) infinite alternate}
+.clink{animation:clink 1.6s cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.lub{animation-name:beat;animation-timing-function:cubic-bezier(.37,0,.63,1);animation-iteration-count:infinite;transform-box:fill-box;transform-origin:center}
+.in{animation:in .9s cubic-bezier(.22,1,.36,1) both}
+.shift{animation:shift 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(185px)}}
+@keyframes rise{from{transform:translateY(185px)}to{transform:translateY(-35px)}}
+@keyframes fly{from{transform:translateX(-80px)}to{transform:translateX(910px)}}
+@keyframes bob{from{transform:translateY(-8px)}to{transform:translateY(8px)}}
+@keyframes sway{from{transform:translateX(-12px) rotate(-10deg)}to{transform:translateX(12px) rotate(10deg)}}
+@keyframes tw{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes flap{from{transform:scale(1,1)}to{transform:scale(1,.45)}}
+@keyframes rocket{0%{transform:translateY(var(--h));opacity:1}30%{transform:translateY(0);opacity:1}31%,100%{opacity:0}}
+@keyframes burst{0%,30%{transform:scale(0);opacity:0}31%{transform:scale(.15);opacity:1}75%{transform:translateY(4px) scale(1);opacity:.9}100%{transform:translateY(12px) scale(1.08);opacity:0}}
+@keyframes flag{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+@keyframes float{from{transform:translateY(-6px) rotate(-4deg)}to{transform:translateY(6px) rotate(4deg)}}
+@keyframes clink{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes shift{from{opacity:0}to{opacity:.55}}
+@keyframes hero{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoom{from{opacity:0;transform:scale(3)}to{opacity:1;transform:scale(1)}}
+@keyframes sub{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes chin{from{fill-opacity:0}to{fill-opacity:1}}
+@keyframes breathe{from{transform:scale(.985)}to{transform:scale(1.015)}}
+@keyframes beat{0%{transform:scale(1)}14%{transform:scale(1.07)}28%{transform:scale(1)}42%{transform:scale(1.04)}70%,100%{transform:scale(1)}}
+@keyframes flip{0%,78%{transform:scaleY(1)}84%,94%{transform:scaleY(-1)}100%{transform:scaleY(1)}}
+@keyframes tilt{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes flicker{0%,40%,44%,47%,100%{opacity:1}42%{opacity:.25}45%{opacity:.55}}
+@keyframes shine{0%{transform:translateX(-200px)}35%,100%{transform:translateX(1030px)}}
+@keyframes gA{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(-4px,1px)}90%{opacity:.9;transform:translate(3px,-1px)}93%{opacity:.9;transform:translate(-2px,0)}95%{opacity:0}}
+@keyframes gB{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(4px,-1px)}90%{opacity:.9;transform:translate(-3px,1px)}93%{opacity:.9;transform:translate(2px,0)}95%{opacity:0}}
+@keyframes jit{0%,86%,95%,100%{transform:none}88%{transform:skewX(-8deg)}91%{transform:skewX(6deg) translateX(2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.hero{animation:hero .8s cubic-bezier(.34,1.56,.64,1) 0.25s both;transform-box:view-box;transform-origin:415px 59px}
+.lp{animation:beat 1.2s cubic-bezier(.37,0,.63,1) 1.25s infinite;transform-box:view-box;transform-origin:415px 59px}
+.sub{animation:sub .6s cubic-bezier(.22,1,.36,1) 0.45s both}
+.pop{animation:pop .6s cubic-bezier(.34,1.56,.64,1) 0.65s both;transform-box:fill-box;transform-origin:center}
+.shine{animation:shine 6s cubic-bezier(.22,1,.36,1) 1.65s infinite}
+@keyframes wave{0%{fill:#ff8fc7}50%{fill:#ffffff}100%{fill:#ff8fc7}}
+
+.sweep{animation:sweep 7.2s linear infinite}
+@keyframes sweep{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d0a24"/><stop offset="1" stop-color="#6b1240"/></linearGradient>
+<linearGradient id="bg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d0a24"/><stop offset="1" stop-color="#6b1240"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe259"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
+<filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+<clipPath id="r"><rect width="830" height="150" rx="14"/></clipPath>
+<clipPath id="hz"><rect width="830" height="114"/></clipPath>
+<clipPath id="tc"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800">Happy Valentine's Day</text></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="830" height="150" fill="url(#bg)"/><rect width="830" height="150" fill="url(#bg2)" class="shift"/>
+<g class="in"><g transform="translate(415.0,63.0)"><g class="lub" style="animation-duration:1.2s"><path d="M0 -8 C-10 -22 -32 -10 -16 6 L0 20 L16 6 C32 -10 10 -22 0 -8Z" transform="scale(3.4)" fill="#ff8fc7" opacity=".13"/></g></g><path d="M0 134 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 " fill="none" stroke="#ff8fc7" stroke-width="1.5" opacity=".18"/><path d="M0 134 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 " pathLength="100" fill="none" stroke="#ffd0e6" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="14 86" filter="url(#blur)" class="sweep"/><path d="M0 134 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 h60 l6 -6 l6 6 h10 l5 8 l7 -30 l7 40 l6 -18 h12 l8 -8 l8 8 h31 " pathLength="100" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="14 86" class="sweep"/></g>
+<g class="in"></g>
+<g class="in"><g transform="translate(628,0)" opacity="0.75"><g class="sway" style="animation-duration:2.54s;animation-delay:-2.93s"><g class="rise" style="animation-duration:9.51s;animation-delay:-11.67s"><text font-size="22" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(678,0)" opacity="0.75"><g class="sway" style="animation-duration:2.90s;animation-delay:-2.98s"><g class="rise" style="animation-duration:10.09s;animation-delay:-0.37s"><text font-size="20" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(20,0)" opacity="0.45"><g class="sway" style="animation-duration:2.84s;animation-delay:-1.30s"><g class="rise" style="animation-duration:12.88s;animation-delay:-5.07s"><text font-size="14" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(819,0)" opacity="0.75"><g class="sway" style="animation-duration:2.96s;animation-delay:-2.63s"><g class="rise" style="animation-duration:9.15s;animation-delay:-0.91s"><text font-size="20" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(768,0)" opacity="0.75"><g class="sway" style="animation-duration:2.28s;animation-delay:-1.05s"><g class="rise" style="animation-duration:8.87s;animation-delay:-14.60s"><text font-size="18" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(219,0)" opacity="0.45"><g class="sway" style="animation-duration:3.10s;animation-delay:-2.80s"><g class="rise" style="animation-duration:13.86s;animation-delay:-15.38s"><text font-size="15" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(253,0)" opacity="0.45"><g class="sway" style="animation-duration:4.19s;animation-delay:-2.82s"><g class="rise" style="animation-duration:12.40s;animation-delay:-14.22s"><text font-size="13" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(383,0)" opacity="0.75"><g class="sway" style="animation-duration:2.79s;animation-delay:-0.55s"><g class="rise" style="animation-duration:8.40s;animation-delay:-13.43s"><text font-size="18" text-anchor="middle" dominant-baseline="middle">💖</text></g></g></g><g transform="translate(99,0)" opacity="0.45"><g class="sway" style="animation-duration:4.02s;animation-delay:-0.50s"><g class="rise" style="animation-duration:11.69s;animation-delay:-9.11s"><text font-size="12" text-anchor="middle" dominant-baseline="middle">💗</text></g></g></g><g transform="translate(804,0)" opacity="1.0"><g class="sway" style="animation-duration:2.64s;animation-delay:-1.18s"><g class="rise" style="animation-duration:5.57s;animation-delay:-12.82s"><text font-size="20" text-anchor="middle" dominant-baseline="middle">💗</text></g></g></g><g transform="translate(691,0)" opacity="0.75"><g class="sway" style="animation-duration:2.75s;animation-delay:-2.04s"><g class="rise" style="animation-duration:7.76s;animation-delay:-13.35s"><text font-size="16" text-anchor="middle" dominant-baseline="middle">💗</text></g></g></g><g transform="translate(506,0)" opacity="1.0"><g class="sway" style="animation-duration:3.20s;animation-delay:-1.01s"><g class="rise" style="animation-duration:6.82s;animation-delay:-6.34s"><text font-size="21" text-anchor="middle" dominant-baseline="middle">💗</text></g></g></g><g transform="translate(793,0)" opacity="0.45"><g class="sway" style="animation-duration:4.69s;animation-delay:-1.63s"><g class="rise" style="animation-duration:11.46s;animation-delay:-15.24s"><text font-size="13" text-anchor="middle" dominant-baseline="middle">💗</text></g></g></g></g>
+
+
+<g class="hero"><g class="lp"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#ff8fc7"><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.40s both, wave 2.6s cubic-bezier(.37,0,.63,1) -2.31s infinite">H</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.44s both, wave 2.6s cubic-bezier(.37,0,.63,1) -2.20s infinite">a</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.47s both, wave 2.6s cubic-bezier(.37,0,.63,1) -2.09s infinite">p</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.51s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.98s infinite">p</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.54s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.87s infinite">y</tspan> <tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.61s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.65s infinite">V</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.65s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.54s infinite">a</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.68s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.43s infinite">l</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.72s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.32s infinite">e</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.75s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.21s infinite">n</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.79s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.10s infinite">t</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.82s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.99s infinite">i</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.86s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.88s infinite">n</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.89s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.77s infinite">e</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.93s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.66s infinite">'</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.96s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.55s infinite">s</tspan> <tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 1.03s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.33s infinite">D</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 1.06s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.22s infinite">a</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 1.10s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.11s infinite">y</tspan></text>
+<g clip-path="url(#tc)"><g class="shine"><rect y="0" width="160" height="150" fill="url(#gl)" transform="skewX(-20)"/></g></g></g></g>
+<text class="sub" x="415.0" y="105.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#ffe0ef">console.log(&quot;I ❤️ code&quot;)</text>
+</g></svg>

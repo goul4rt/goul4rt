@@ -4,7 +4,7 @@
 # Aroldo Barros
 
 **Senior Software Engineer · mobile security for banks · AI agents in production**
-
+{{COUNTDOWN}}
 </div>
 
 ###
@@ -15,7 +15,7 @@ I've been building web and mobile apps for seven years, most of them in fintech 
 
 Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I built Estuda.com's React Native app from scratch to 1M+ users.
 
-### 🤖 AI in production and open source
+### {{EMOJI}} AI in production and open source
 
 | Project | What it does |
 |---|---|
