@@ -21,7 +21,7 @@ Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I 
 | Project | What it does |
 |---|---|
 | [**Delfus**](https://delfus.app) · in production | Discord security bot I run on my own. OCR, perceptual hashing and an LLM catch scams before anyone clicks (3,000+ in one month); an admin agent works behind a deterministic policy guard. 350+ servers, 1.29M+ members. Its MCP server is open source: [mcp-discord](https://github.com/goul4rt/mcp-discord). |
-| [**lgpd-skills**](https://github.com/goul4rt/lgpd-skills) ⭐ 300+ | 19 Agent Skills that run LGPD audits inside the codebase. Works in Claude Code, Codex, Gemini CLI, Cursor and OpenCode. |
+| [**lgpd-skills**](https://github.com/goul4rt/lgpd-skills) ⭐ 300+ | 19 Agent Skills that run LGPD audits inside the codebase. |
 | [**quick-guardrails-ia**](https://github.com/goul4rt/quick-guardrails-ia) | Guardrails for coding agents that hold even when the agent misbehaves: CI gate that blocks the merge, deterministic hooks, pinned supply chain. |
 
 ### 💻 Stack
