@@ -32,8 +32,8 @@ Before that I shipped NFC tap-to-pay at Finaya with a Kotlin TurboModule, and I 
 ### 💻 Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,kotlin,nodejs,py,nextjs,postgres,redis,aws,docker,githubactions&theme=dark">
-  <img alt="" src="https://skillicons.dev/icons?i=ts,react,kotlin,nodejs,py,nextjs,postgres,redis,aws,docker,githubactions&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Ckotlin%2Cnodejs%2Cpy%2Cnextjs%2Cpostgres%2Credis%2Caws%2Cdocker%2Cgithubactions&theme=dark">
+  <img alt="" src="https://skillicons.dev/icons?i=ts%2Creact%2Ckotlin%2Cnodejs%2Cpy%2Cnextjs%2Cpostgres%2Credis%2Caws%2Cdocker%2Cgithubactions&theme=light">
 </picture>
 
 **Mobile** · React Native (New Architecture, TurboModules), Kotlin, NFC, app attestation, RASP, mTLS<br>
