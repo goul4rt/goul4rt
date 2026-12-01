@@ -3,6 +3,10 @@
 Script para gerar README.md com decorações comemorativas
 """
 
+import calendar
+import json
+import os
+import urllib.request
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -55,7 +59,7 @@ CELEBRATIONS = {
         'footer': '\n\n<div align="center">\n  <h3>🎊 Happy Carnival! 🎊</h3>\n  <p>Enjoy, Dance, Code! 🎭</p>\n</div>\n'
     },
     'sao_joao': {
-        'dates': [(6, 23), (6, 24)],
+        'dates': [(6, 24)],  # 23/06 é do Alan Turing
         'header': '🌽🔥 <h3 align="center">Happy São João! 🎆🪗</h3>\n<div align="center"><h4>🎵 Let\'s code to the sound of forró! 🎵</h4></div>',
         'theme': 'solarized-dark',
         'gif_url': 'https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjBpY3RtdHc0czJwaWNtdzNmMTZqemNydW91NjJpaXpnanA0NGY1ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/geALIfiLlUqnSYn0xf/giphy.gif',
@@ -126,13 +130,57 @@ CELEBRATIONS = {
     },
 }
 
+def _extra(theme, footer_title, footer_text, dates=()):
+    return {
+        'dates': list(dates),
+        'theme': theme,
+        'footer': f'\n\n<div align="center">\n  <h3>{footer_title}</h3>\n  <p>{footer_text}</p>\n</div>\n',
+    }
+
+
+CELEBRATIONS.update({
+    'pascoa': _extra('buefy', '🐣 Happy Easter! 🐣', 'May all your eggs hatch and all your builds pass.'),  # calculada
+    'mulher': _extra('midnight-purple', "💜 International Women's Day 💜", 'Thank you, Ada, Grace, Hedy, Katherine and Margaret.', [(3, 8)]),
+    'backup_day': _extra('github-dark', '💾 World Backup Day 💾', 'The best time to test your backup was yesterday.', [(3, 31)]),
+    'namorados': _extra('buefy', '💞 Feliz Dia dos Namorados 💞', 'Sem conflitos no merge.', [(6, 12)]),
+    'turing': _extra('onedark', '🔐 Happy Birthday, Alan Turing 🔐', '“We can only see a short distance ahead, but we can see plenty there that needs to be done.”', [(6, 23)]),
+    'pride': _extra('radical', '🏳️‍🌈 Happy Pride 🏳️‍🌈', 'Everyone belongs in tech.', [(6, 28)]),
+    'sysadmin': _extra('cobalt', '🖥️ SysAdmin Day 🖥️', 'Have you thanked whoever is on call today?'),  # calculada
+    'linux': _extra('github-dark', '🐧 Happy Birthday, Linux 🐧', 'From a hobby to almost every server on Earth.', [(8, 25)]),
+    'pirate': _extra('cobalt', "🏴‍☠️ Arr, matey! 🏴‍☠️", 'git push --force? Walk the plank!', [(9, 19)]),
+    'criancas': _extra('tokyonight', '🪁 Feliz Dia das Crianças 🪁', 'Todo programador já foi uma criança curiosa.', [(10, 12)]),
+    'ada_lovelace': _extra('midnight-purple', '⚙️ Ada Lovelace Day ⚙️', 'Celebrating women in science, tech, engineering and maths.'),  # calculada
+    'leap_day': _extra('nord', '🐸 Happy Leap Day 🐸', 'Hope your date libraries are ready.'),  # só em ano bissexto
+    'sexta_13': _extra('halloween', '🐈‍⬛ Friday the 13th 🐈‍⬛', 'Deploy freeze in effect. Just in case.'),  # toda sexta-feira 13
+})
+
+# Datas pessoais: ficam desligadas até alguém preencher (mês, dia). A data vai para o repositório público.
+PERSONAL_DATES = {
+    'aniversario': None,  # ex.: (5, 17)
+    'delfus': None,       # ex.: (3, 2)
+}
+for _key, _md_ in PERSONAL_DATES.items():
+    CELEBRATIONS[_key] = _extra('radical' if _key == 'aniversario' else 'cobalt',
+                                '🎂 Thanks for stopping by on my birthday! 🎂' if _key == 'aniversario' else '🛡️ Happy birthday, Delfus! 🛡️',
+                                'Another year, another release.' if _key == 'aniversario' else 'One more year blocking scams on Discord.',
+                                [_md_] if _md_ else [])
+
+# Ordem de checagem quando duas datas caem no mesmo dia: Páscoa ganha de tudo (31/03, 01/04, 22/04), o 29/02 ganha do Carnaval,
+# Carnaval ganha do Dia da Mulher, Dia das Crianças ganha do Ada Lovelace Day (2ª terça de outubro pode ser 12/10)
+# e a sexta-feira 13 só aparece se não houver outra data.
+PRIORITY = ['pascoa', 'leap_day', *[k for k in CELEBRATIONS if k not in ('pascoa', 'leap_day', 'sexta_13')], 'sexta_13']
+
+# marcos de estrelas do lgpd-skills: a faixa fica 7 dias no ar a partir do dia da N-ésima estrela
+STAR_REPO = 'goul4rt/lgpd-skills'
+STAR_DAYS = 7
+
 # Tema e GIF padrão
 DEFAULT_THEME = 'tokyonight'
 DEFAULT_GIF = 'https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDhsNDM1YWt5OHYzbTVoamRyMW1kZzJncTJobXA2c2Q4Y2VpMXVnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/82nxC1u2BC8VU1wiZq/giphy.gif'
 
 
-def carnival_dates(year):
-    """Sábado a terça de Carnaval: a terça cai 47 dias antes da Páscoa"""
+def easter(year):
+    """Domingo de Páscoa (algoritmo gregoriano anônimo)"""
     a, b, c = year % 19, year // 100, year % 100
     d, e = b // 4, b % 4
     f = (b + 8) // 25
@@ -143,7 +191,12 @@ def carnival_dates(year):
     m = (a + 11 * h + 22 * l) // 451
     month = (h + l - 7 * m + 114) // 31
     day = (h + l - 7 * m + 114) % 31 + 1
-    tuesday = date(year, month, day) - timedelta(days=47)
+    return date(year, month, day)
+
+
+def carnival_dates(year):
+    """Sábado a terça de Carnaval: a terça cai 47 dias antes da Páscoa"""
+    tuesday = easter(year) - timedelta(days=47)
     return [((tuesday - timedelta(days=n)).month, (tuesday - timedelta(days=n)).day) for n in range(3, -1, -1)]
 
 
@@ -153,11 +206,34 @@ def programmer_day(year):
     return (d.month, d.day)
 
 
+def nth_weekday(year, month, weekday, n):
+    """n-ésimo dia da semana do mês (weekday: segunda=0); n=-1 é o último"""
+    if n > 0:
+        first = date(year, month, 1)
+        return first + timedelta(days=(weekday - first.weekday()) % 7 + 7 * (n - 1))
+    last = date(year, month, calendar.monthrange(year, month)[1])
+    return last - timedelta(days=(last.weekday() - weekday) % 7)
+
+
+def _md(d):
+    return [(d.month, d.day)]
+
+
 def dates_for(key, year):
     if key == 'carnaval':
         return carnival_dates(year)
     if key == 'programador':
         return [programmer_day(year)]
+    if key == 'pascoa':
+        return _md(easter(year))
+    if key == 'ada_lovelace':
+        return _md(nth_weekday(year, 10, 1, 2))   # segunda terça de outubro
+    if key == 'sysadmin':
+        return _md(nth_weekday(year, 7, 4, -1))   # última sexta de julho
+    if key == 'leap_day':
+        return [(2, 29)] if calendar.isleap(year) else []
+    if key == 'sexta_13':
+        return [(m, 13) for m in range(1, 13) if date(year, m, 13).weekday() == 4]
     return CELEBRATIONS[key]['dates']
 
 
@@ -168,9 +244,30 @@ def today():
 def get_current_key(day=None):
     """Chave da data comemorativa de hoje, ou None"""
     day = day or today()
-    for key in CELEBRATIONS:
+    for key in PRIORITY:
         if (day.month, day.day) in dates_for(key, day.year):
             return key
+    return None
+
+
+def star_milestone(day):
+    """Chave stars_N se o lgpd-skills chegou à N-ésima estrela nos últimos STAR_DAYS dias; None se não, ou sem rede"""
+    if os.environ.get('FESTIVE_OFFLINE'):
+        return None
+    headers = {'Accept': 'application/vnd.github.star+json', 'User-Agent': 'profile-readme'}
+    if os.environ.get('GITHUB_TOKEN'):
+        headers['Authorization'] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    for n in sorted(festive.STAR_MILESTONES, reverse=True):
+        url = f'https://api.github.com/repos/{STAR_REPO}/stargazers?per_page=100&page={(n - 1) // 100 + 1}'
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=10) as r:
+                page = json.load(r)
+        except Exception:
+            return None
+        idx = (n - 1) % 100
+        if len(page) > idx:
+            starred = date.fromisoformat(page[idx]['starred_at'][:10])
+            return f'stars_{n}' if 0 <= (day - starred).days < STAR_DAYS else None
     return None
 
 
@@ -196,11 +293,12 @@ def generate_readme(day=None):
     day = day or today()
     key = get_current_key(day)
     c = CELEBRATIONS[key] if key else {}
+    banner = key or star_milestone(day)
     readme = TEMPLATE.read_text(encoding='utf-8')
     for k, value in {
-        '{{BANNER}}': festive.banner_html(key) if key else '',
-        '{{COUNTDOWN}}': '' if key else festive.countdown_line(day, next_dates(day)),
-        '{{EMOJI}}': festive.heading_emoji(key),
+        '{{BANNER}}': festive.banner_html(banner) if banner else '',
+        '{{COUNTDOWN}}': '' if banner else festive.countdown_line(day, next_dates(day)),
+        '{{EMOJI}}': festive.heading_emoji(banner),
         '{{FOOTER}}': c.get('footer', ''),
         '{{THEME}}': c.get('theme', DEFAULT_THEME),
         '{{GIF}}': c.get('gif_url', DEFAULT_GIF),

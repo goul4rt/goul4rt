@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="150" viewBox="0 0 830 150" role="img" aria-label="Happy Easter. egg.hatch() → 🐣">
+<title>Happy Easter. egg.hatch() → 🐣</title>
+<style>
+.fall{animation:fall cubic-bezier(.37,0,.63,1) infinite}
+.rise{animation:rise cubic-bezier(.37,0,.63,1) infinite}
+.fly{animation:fly cubic-bezier(.37,0,.63,1) infinite}
+.bob{animation:bob cubic-bezier(.37,0,.63,1) infinite alternate}
+.sway{animation:sway cubic-bezier(.37,0,.63,1) infinite alternate}
+.tw{animation:tw cubic-bezier(.37,0,.63,1) infinite}
+.flap{animation:flap cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:center}
+.rocket{animation:rocket cubic-bezier(.22,1,.36,1) infinite}
+.burst{animation:burst cubic-bezier(.22,1,.36,1) infinite}
+.flag{animation:flag cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:top center}
+.float{animation:float 4.2s cubic-bezier(.37,0,.63,1) infinite alternate}
+.clink{animation:clink 1.6s cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.lub{animation-name:beat;animation-timing-function:cubic-bezier(.37,0,.63,1);animation-iteration-count:infinite;transform-box:fill-box;transform-origin:center}
+.in{animation:in .9s cubic-bezier(.22,1,.36,1) both}
+.shift{animation:shift 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+.grow{animation-name:grow;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-fill-mode:both}
+@keyframes grow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(185px)}}
+@keyframes rise{from{transform:translateY(185px)}to{transform:translateY(-35px)}}
+@keyframes fly{from{transform:translateX(-80px)}to{transform:translateX(910px)}}
+@keyframes bob{from{transform:translateY(-8px)}to{transform:translateY(8px)}}
+@keyframes sway{from{transform:translateX(-12px) rotate(-10deg)}to{transform:translateX(12px) rotate(10deg)}}
+@keyframes tw{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes flap{from{transform:scale(1,1)}to{transform:scale(1,.45)}}
+@keyframes rocket{0%{transform:translateY(var(--h));opacity:1}30%{transform:translateY(0);opacity:1}31%,100%{opacity:0}}
+@keyframes burst{0%,30%{transform:scale(0);opacity:0}31%{transform:scale(.15);opacity:1}75%{transform:translateY(4px) scale(1);opacity:.9}100%{transform:translateY(12px) scale(1.08);opacity:0}}
+@keyframes flag{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+@keyframes float{from{transform:translateY(-6px) rotate(-4deg)}to{transform:translateY(6px) rotate(4deg)}}
+@keyframes clink{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes shift{from{opacity:0}to{opacity:.55}}
+@keyframes hero{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoom{from{opacity:0;transform:scale(3)}to{opacity:1;transform:scale(1)}}
+@keyframes sub{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes chin{from{fill-opacity:0}to{fill-opacity:1}}
+@keyframes breathe{from{transform:scale(.985)}to{transform:scale(1.015)}}
+@keyframes beat{0%{transform:scale(1)}14%{transform:scale(1.07)}28%{transform:scale(1)}42%{transform:scale(1.04)}70%,100%{transform:scale(1)}}
+@keyframes flip{0%,78%{transform:scaleY(1)}84%,94%{transform:scaleY(-1)}100%{transform:scaleY(1)}}
+@keyframes tilt{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes flicker{0%,40%,44%,47%,100%{opacity:1}42%{opacity:.25}45%{opacity:.55}}
+@keyframes shine{0%{transform:translateX(-200px)}35%,100%{transform:translateX(1030px)}}
+@keyframes gA{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(-4px,1px)}90%{opacity:.9;transform:translate(3px,-1px)}93%{opacity:.9;transform:translate(-2px,0)}95%{opacity:0}}
+@keyframes gB{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(4px,-1px)}90%{opacity:.9;transform:translate(-3px,1px)}93%{opacity:.9;transform:translate(2px,0)}95%{opacity:0}}
+@keyframes jit{0%,86%,95%,100%{transform:none}88%{transform:skewX(-8deg)}91%{transform:skewX(6deg) translateX(2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.hero{animation:hero .8s cubic-bezier(.34,1.56,.64,1) 0.25s both;transform-box:view-box;transform-origin:415px 59px}
+.lp{animation:breathe 3.6s cubic-bezier(.37,0,.63,1) 1.25s infinite alternate;transform-box:view-box;transform-origin:415px 59px}
+.sub{animation:sub .6s cubic-bezier(.22,1,.36,1) 0.45s both}
+.pop{animation:pop .6s cubic-bezier(.34,1.56,.64,1) 0.65s both;transform-box:fill-box;transform-origin:center}
+.shine{animation:shine 6s cubic-bezier(.22,1,.36,1) 1.65s infinite}
+@keyframes wave{0%{fill:#ffd6f5}33%{fill:#b5f5ff}67%{fill:#fff3a8}100%{fill:#ffd6f5}}
+
+.walkl{animation:walkl cubic-bezier(.37,0,.63,1) infinite}
+.walkr{animation:walkr cubic-bezier(.37,0,.63,1) infinite}
+.hop{animation-name:hop;animation-iteration-count:infinite}
+.waddle{animation:waddle cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+@keyframes walkl{from{transform:translateX(880px)}to{transform:translateX(-60px)}}
+@keyframes walkr{from{transform:translateX(-60px)}to{transform:translateX(880px)}}
+@keyframes waddle{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes hop{0%{transform:translateY(0);animation-timing-function:cubic-bezier(.22,1,.36,1)}50%{transform:translateY(var(--hop,-16px));animation-timing-function:cubic-bezier(.55,0,1,.45)}100%{transform:translateY(0)}}
+
+.wobble{animation:wobble cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.peek{animation:peek 5s cubic-bezier(.34,1.56,.64,1) infinite}
+@keyframes wobble{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes peek{0%,40%{transform:translateY(10px)}50%,85%{transform:translateY(-6px)}95%,100%{transform:translateY(10px)}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f2a44"/><stop offset="1" stop-color="#3a2d5c"/></linearGradient>
+<linearGradient id="bg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2a44"/><stop offset="1" stop-color="#3a2d5c"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe259"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
+<filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="soft" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="10"/></filter>
+<clipPath id="r"><rect width="830" height="150" rx="14"/></clipPath>
+<clipPath id="hz"><rect width="830" height="114"/></clipPath>
+<clipPath id="tc"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800">Happy Easter</text></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="830" height="150" fill="url(#bg)"/><rect width="830" height="150" fill="url(#bg2)" class="shift"/>
+<g class="in"><path d="M0 136 Q60 128 120 136 T240 134 T420 138 T620 134 T830 136 V150 H0Z" fill="#2f6b3a" opacity=".9"/></g>
+<g class="in"></g>
+<g class="in"><g transform="translate(494,48)"><g class="tw" style="animation-duration:2.74s;animation-delay:-1.14s"><circle r="2.5" fill="#fff3a8"/></g></g><g transform="translate(27,41)"><g class="tw" style="animation-duration:3.00s;animation-delay:-1.23s"><circle r="2.9" fill="#fff3a8"/></g></g><g transform="translate(142,30)"><g class="tw" style="animation-duration:3.03s;animation-delay:-1.47s"><circle r="2.9" fill="#fff3a8"/></g></g><g transform="translate(523,136)"><g class="tw" style="animation-duration:3.00s;animation-delay:-0.91s"><circle r="3.2" fill="#fff3a8"/></g></g><g transform="translate(307,136)"><g class="tw" style="animation-duration:2.56s;animation-delay:-1.39s"><circle r="2.9" fill="#fff3a8"/></g></g><g transform="translate(521,136)"><g class="tw" style="animation-duration:2.45s;animation-delay:-1.44s"><circle r="2.0" fill="#fff3a8"/></g></g><g transform="translate(260,73)"><g class="tw" style="animation-duration:2.94s;animation-delay:-1.56s"><circle r="3.4" fill="#fff3a8"/></g></g><g transform="translate(270,98)"><g class="tw" style="animation-duration:2.44s;animation-delay:-1.24s"><circle r="2.8" fill="#fff3a8"/></g></g><g transform="translate(673,119)"><g class="tw" style="animation-duration:2.03s;animation-delay:-2.45s"><circle r="2.0" fill="#fff3a8"/></g></g><g transform="translate(133,17)"><g class="tw" style="animation-duration:2.14s;animation-delay:-0.72s"><circle r="3.2" fill="#fff3a8"/></g></g><g transform="translate(358,0)" opacity="0.75"><g class="sway" style="animation-duration:2.32s;animation-delay:-0.53s"><g class="rise" style="animation-duration:8.74s;animation-delay:-18.00s"><text font-size="20" text-anchor="middle" dominant-baseline="middle">🦋</text></g></g></g><g transform="translate(316,0)" opacity="1.0"><g class="sway" style="animation-duration:2.03s;animation-delay:-1.65s"><g class="rise" style="animation-duration:6.97s;animation-delay:-9.83s"><text font-size="20" text-anchor="middle" dominant-baseline="middle">🦋</text></g></g></g></g>
+<g transform="translate(58,140)"><g class="pop" style="animation-duration:0.60s;animation-delay:0.75s"><g class="wobble" style="animation-duration:1.60s;animation-delay:-1.05s"><ellipse cy="-12" rx="9.5" ry="12.5" fill="#ffb3d9"/><path d="M-9 0 L-9 2 L-6 -1 L-3 2 L0 -1 L3 2 L6 -1 L9 2" transform="translate(0,-12)" stroke="#ffffff" stroke-width="2" fill="none"/><circle cx="-3" cy="-17" r="1.6" fill="#ffffff" opacity=".8"/><circle cx="4" cy="-7" r="1.4" fill="#ffffff"/></g></g></g><g transform="translate(104,140)"><g class="pop" style="animation-duration:0.60s;animation-delay:0.89s"><g class="wobble" style="animation-duration:2.07s;animation-delay:-0.63s"><ellipse cy="-12" rx="9.5" ry="12.5" fill="#b5f5ff"/><path d="M-9 0 L-9 2 L-6 -1 L-3 2 L0 -1 L3 2 L6 -1 L9 2" transform="translate(0,-12)" stroke="#ff8fc7" stroke-width="2" fill="none"/><circle cx="-3" cy="-17" r="1.6" fill="#ffffff" opacity=".8"/><circle cx="4" cy="-7" r="1.4" fill="#ff8fc7"/></g></g></g><g transform="translate(150,140)"><g class="peek"><text x="0" y="-10" font-size="18" text-anchor="middle" dominant-baseline="middle">🐣</text></g><g class="pop" style="animation-duration:0.60s;animation-delay:1.03s"><g class="wobble" style="animation-duration:2.23s;animation-delay:-0.56s"><ellipse cy="-12" rx="9.5" ry="12.5" fill="#fff3a8"/><path d="M-9 0 L-9 2 L-6 -1 L-3 2 L0 -1 L3 2 L6 -1 L9 2" transform="translate(0,-12)" stroke="#7cc8ff" stroke-width="2" fill="none"/><circle cx="-3" cy="-17" r="1.6" fill="#ffffff" opacity=".8"/><circle cx="4" cy="-7" r="1.4" fill="#7cc8ff"/></g></g></g><g transform="translate(680,140)"><g class="pop" style="animation-duration:0.60s;animation-delay:1.17s"><g class="wobble" style="animation-duration:1.88s;animation-delay:-1.40s"><ellipse cy="-12" rx="9.5" ry="12.5" fill="#c8b6ff"/><path d="M-9 0 L-9 2 L-6 -1 L-3 2 L0 -1 L3 2 L6 -1 L9 2" transform="translate(0,-12)" stroke="#fff3a8" stroke-width="2" fill="none"/><circle cx="-3" cy="-17" r="1.6" fill="#ffffff" opacity=".8"/><circle cx="4" cy="-7" r="1.4" fill="#fff3a8"/></g></g></g><g transform="translate(726,140)"><g class="pop" style="animation-duration:0.60s;animation-delay:1.31s"><g class="wobble" style="animation-duration:1.92s;animation-delay:-0.47s"><ellipse cy="-12" rx="9.5" ry="12.5" fill="#b8f5c0"/><path d="M-9 0 L-9 2 L-6 -1 L-3 2 L0 -1 L3 2 L6 -1 L9 2" transform="translate(0,-12)" stroke="#ff8fc7" stroke-width="2" fill="none"/><circle cx="-3" cy="-17" r="1.6" fill="#ffffff" opacity=".8"/><circle cx="4" cy="-7" r="1.4" fill="#ff8fc7"/></g></g></g><g transform="translate(772,140)"><g class="pop" style="animation-duration:0.60s;animation-delay:1.45s"><g class="wobble" style="animation-duration:2.17s;animation-delay:-1.15s"><ellipse cy="-12" rx="9.5" ry="12.5" fill="#ffd1a8"/><path d="M-9 0 L-9 2 L-6 -1 L-3 2 L0 -1 L3 2 L6 -1 L9 2" transform="translate(0,-12)" stroke="#7c6cff" stroke-width="2" fill="none"/><circle cx="-3" cy="-17" r="1.6" fill="#ffffff" opacity=".8"/><circle cx="4" cy="-7" r="1.4" fill="#7c6cff"/></g></g></g><g transform="translate(0,124)"><g class="walkl" style="animation-duration:10.00s;animation-delay:-2.00s"><g class="hop" style="--hop:-18px;animation-duration:0.6s"><text x="0" y="0" font-size="22" text-anchor="middle" dominant-baseline="middle">🐇</text></g></g></g>
+
+<g class="hero"><g class="lp"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#ffd6f5"><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.40s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.32s infinite">H</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.44s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.21s infinite">a</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.47s both, wave 2.6s cubic-bezier(.37,0,.63,1) -1.10s infinite">p</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.51s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.99s infinite">p</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.54s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.88s infinite">y</tspan> <tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.61s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.66s infinite">E</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.65s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.55s infinite">a</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.68s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.44s infinite">s</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.72s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.33s infinite">t</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.75s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.22s infinite">e</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.79s both, wave 2.6s cubic-bezier(.37,0,.63,1) -0.11s infinite">r</tspan></text>
+<g clip-path="url(#tc)"><g class="shine"><rect y="0" width="160" height="150" fill="url(#gl)" transform="skewX(-20)"/></g></g></g></g>
+<text class="sub" x="415.0" y="105.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#fff3c4">egg.hatch() → 🐣</text>
+</g></svg>

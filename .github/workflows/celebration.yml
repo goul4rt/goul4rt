@@ -32,6 +32,8 @@ jobs:
           python-version: '3.10'
 
       - name: Generate celebration README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/celebration_generator.py
 

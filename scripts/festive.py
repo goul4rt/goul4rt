@@ -112,7 +112,91 @@ FESTIVE = {
                       bg=("#0f2a1a", "#1d4d2f"), fg="#9be564", sub_fg="#e3f7d3",
                       particles=[("fall", "🍃", 8), ("fall", "🌱", 3)], corners="🌍",
                       fx=("cascade", "wave"), accent=["#ffffff"]),
+    "sexta_13": dict(title="Friday the 13th", sub="Rule #1: never deploy on a Friday the 13th",
+                     emoji="🐈‍⬛", label="Friday the 13th", countdown=0,
+                     bg=("#07070b", "#1d1022"), fg="#ececec", sub_fg="#c9b8d6",
+                     particles=[("static", "dot:#9d8fb0", 22), ("fly", "🦇", 2)], corners="",
+                     loop="flicker", fx=("cascade", "glitch")),
+    "pascoa": dict(title="Happy Easter", sub="egg.hatch() → 🐣",
+                   emoji="🐣", label="Easter", countdown=7,
+                   bg=("#1f2a44", "#3a2d5c"), fg="#ffd6f5", sub_fg="#fff3c4",
+                   particles=[("twinkle", "dot:#fff3a8", 10), ("rise", "🦋", 2)], corners="",
+                   fx=("cascade", "wave"), accent=["#b5f5ff", "#fff3a8"], sub_mono=True),
+    "ada_lovelace": dict(title="Happy Ada Lovelace Day", sub="The first published algorithm, 1843",
+                         emoji="⚙️", label="Ada Lovelace Day", countdown=0,
+                         bg=("#1a1426", "#2e2140"), fg="#e6c07b", sub_fg="#efe3cf",
+                         particles=[("static", "dot:#e6c07b", 18), ("twinkle", "dot:#e6c07b", 6)], corners="",
+                         fx=("cascade", "wave"), accent=["#fff4d6"]),
+    "turing": dict(title="Happy Birthday, Alan Turing", sub="“Can machines think?” (1950)",
+                   emoji="🔐", label="Alan Turing's birthday", countdown=0,
+                   bg=("#11151c", "#1f2733"), fg="#f2d492", sub_fg="#dfe6ee",
+                   particles=[("static", "dot:#f2d492", 16)], corners="",
+                   fx=("type",)),
+    "sysadmin": dict(title="Happy SysAdmin Day", sub="Thank the people who keep it at 99.999%",
+                     emoji="🖥️", label="SysAdmin Day", countdown=0,
+                     bg=("#0b1220", "#131f36"), fg="#7ee0ff", sub_fg="#cfe8ff",
+                     particles=[("static", "dot:#7ee0ff", 16)], corners="",
+                     fx=("cascade", "wave"), accent=["#7cff9b"]),
+    "backup_day": dict(title="World Backup Day", sub="Don't be an April Fool: back up your data",
+                       emoji="💾", label="World Backup Day", countdown=0,
+                       bg=("#07202a", "#0c3442"), fg="#5eead4", sub_fg="#d6fff8",
+                       particles=[("static", "dot:#5eead4", 18)], corners="",
+                       fx=("cascade",)),
+    "criancas": dict(title="Feliz Dia das Crianças", sub="Brincar também é programar",
+                     emoji="🪁", label="Dia das Crianças", countdown=0,
+                     bg=("#0b3d91", "#1f7ae0"), fg="#ffe14d", sub_fg="#ffffff",
+                     particles=[("fall", "conf:#ff5e7e,#ffe14d,#7cff9b,#ffffff,#ff9f43", 14)], corners="",
+                     fx=("cascade", "wave"), accent=["#ff7eb6", "#7cff9b", "#ffffff"]),
+    "namorados": dict(title="Feliz Dia dos Namorados", sub='git merge --no-ff "nós dois"',
+                      emoji="💞", label="Dia dos Namorados", countdown=0,
+                      bg=("#2a0a1f", "#4a0f2e"), fg="#ff6fa8", sub_fg="#ffe0ef",
+                      particles=[("rise", "💕", 6), ("rise", "💌", 3)], corners="",
+                      loop="beat", beat=1.2, fx=("cascade", "wave"), accent=["#ffffff"], sub_mono=True),
+    "leap_day": dict(title="Happy Leap Day", sub="February 29: the date your tests forgot",
+                     emoji="🐸", label="Leap Day", countdown=0,
+                     bg=("#10213a", "#1e3a5f"), fg="#9ad1ff", sub_fg="#e3f1ff",
+                     particles=[("static", "dot:#9ad1ff", 18)], corners="",
+                     loop="sway", fx=("cascade",)),
+    "linux": dict(title="Happy Birthday, Linux", sub="“just a hobby, won't be big and professional” (Linus, 1991)",
+                  emoji="🐧", label="Linux's birthday", countdown=0,
+                  bg=("#0e0e0e", "#262626"), fg="#ffcc00", sub_fg="#eeeeee",
+                  particles=[("static", "dot:#ffcc00", 14)], corners="",
+                  fx=("type",)),
+    "mulher": dict(title="International Women's Day", sub="Ada, Grace, Hedy, Katherine, Margaret… and the next one",
+                   emoji="💜", label="International Women's Day", countdown=0,
+                   bg=("#2d0b3a", "#4b1460"), fg="#f5b0ff", sub_fg="#f6e6ff",
+                   particles=[("rise", "💜", 5), ("fall", "🌸", 6)], corners="",
+                   fx=("cascade", "wave"), accent=["#ffffff"]),
+    "pirate": dict(title="Talk Like a Pirate Day", sub="git checkout treasure  # arr!",
+                   emoji="🏴‍☠️", label="Talk Like a Pirate Day", countdown=0,
+                   bg=("#062a3a", "#0b4a5e"), fg="#ffd27a", sub_fg="#e6f6ff",
+                   particles=[("static", "dot:#ffffff", 16)], corners="",
+                   loop="sway", fx=("cascade",), sub_mono=True),
+    "pride": dict(title="Happy Pride", sub="Everyone belongs in tech",
+                  emoji="🏳️‍🌈", label="Pride", countdown=0,
+                  bg=("#141428", "#24244a"), fg="#ffffff", sub_fg="#ececff",
+                  particles=[("fall", "conf:#e40303,#ff8c00,#ffed00,#008026,#24408e,#732982", 20)], corners="",
+                  fx=("cascade", "wave"), accent=["#ff5c5c", "#ffb347", "#ffed6b", "#5fd47a", "#6f8cff", "#c77dff"]),
+    "aniversario": dict(title="It's my birthday!", sub="One more year of shipping",
+                        emoji="🎂", label="my birthday", countdown=0,
+                        bg=("#2b1340", "#5a1f63"), fg="#ffd166", sub_fg="#fde8ff",
+                        particles=[("fall", "conf:#ffd166,#ff6fa8,#6ee7f9,#b388ff,#7cff9b", 22)], corners="",
+                        loop="beat", beat=1.0, fx=("cascade", "wave"), accent=["#ff6fa8", "#6ee7f9"]),
+    "delfus": dict(title="Happy birthday, Delfus", sub="Keeping 350+ Discord servers safe from scams",
+                   emoji="🛡️", label="Delfus's birthday", countdown=0,
+                   bg=("#0a1630", "#16285a"), fg="#8ab4ff", sub_fg="#e3ecff",
+                   particles=[("static", "dot:#8ab4ff", 22), ("twinkle", "dot:#ffffff", 8)], corners="",
+                   fx=("cascade", "wave"), accent=["#ffffff"]),
 }
+
+STAR_MILESTONES = (500, 1000, 2000, 5000)
+for _n in STAR_MILESTONES:
+    FESTIVE[f"stars_{_n}"] = dict(
+        title=f"lgpd-skills hit {_n:,} stars", sub="Thank you! 19 open-source Agent Skills for LGPD audits",
+        emoji="⭐", label="", countdown=0, stars=_n,
+        bg=("#0d1530", "#1b2a5c"), fg="#ffd84d", sub_fg="#e6ecff",
+        particles=[("fall", "⭐", 8), ("static", "dot:#ffffff", 30), ("twinkle", "dot:#ffd84d", 10)], corners="",
+        fx=("cascade", "wave"), accent=["#ffffff"])
 
 # Motion: regras do LottieFiles/motion-design-skill (timing, easing, coreografia).
 # - deslocamento sem velocidade constante: loops em seno, entradas em ease-out, aceleração em ease-in;
@@ -147,6 +231,8 @@ CSS = f"""
 .lub{{animation-name:beat;animation-timing-function:{SINE};animation-iteration-count:infinite;transform-box:fill-box;transform-origin:center}}
 .in{{animation:in .9s {OUT} both}}
 .shift{{animation:shift 12s {SINE} infinite alternate}}
+.grow{{animation-name:grow;animation-timing-function:{OUT};animation-fill-mode:both}}
+@keyframes grow{{from{{stroke-dashoffset:100}}to{{stroke-dashoffset:0}}}}
 @keyframes fall{{from{{transform:translateY(-30px)}}to{{transform:translateY(185px)}}}}
 @keyframes rise{{from{{transform:translateY(185px)}}to{{transform:translateY(-35px)}}}}
 @keyframes fly{{from{{transform:translateX(-80px)}}to{{transform:translateX(910px)}}}}
@@ -643,7 +729,474 @@ def _sc_earth_day(f, rnd, D):
     return [], front, css
 
 
+HOP = (f"@keyframes hop{{0%{{transform:translateY(0);animation-timing-function:{OUT}}}"
+       f"50%{{transform:translateY(var(--hop,-16px));animation-timing-function:{IN}}}100%{{transform:translateY(0)}}}}")
+
+
+def _walker(char, size, y, dur, delay, inner_cls="", inner_dur=.55, rtl=True, hop=None):
+    """Bicho atravessando a faixa no chão: pulando (hop) ou balançando (inner_cls)."""
+    cls = "walkl" if rtl else "walkr"
+    inner = _emoji(char, size)
+    if hop:
+        inner = f'<g class="hop" style="--hop:{hop}px;animation-duration:{inner_dur}s">{inner}</g>'
+    elif inner_cls:
+        inner = f'<g {_anim(inner_cls, inner_dur, 0)}>{inner}</g>'
+    return f'<g transform="translate(0,{y})"><g {_anim(cls, dur, delay)}>{inner}</g></g>'
+
+
+WALK_CSS = f"""
+.walkl{{animation:walkl {SINE} infinite}}
+.walkr{{animation:walkr {SINE} infinite}}
+.hop{{animation-name:hop;animation-iteration-count:infinite}}
+.waddle{{animation:waddle {SINE} infinite alternate;transform-box:fill-box;transform-origin:bottom center}}
+@keyframes walkl{{from{{transform:translateX(880px)}}to{{transform:translateX(-60px)}}}}
+@keyframes walkr{{from{{transform:translateX(-60px)}}to{{transform:translateX(880px)}}}}
+@keyframes waddle{{from{{transform:rotate(-9deg)}}to{{transform:rotate(9deg)}}}}
+{HOP}
+"""
+
+
+def _sc_sexta_13(f, rnd, D):
+    cracks = []
+    for k in range(6):
+        a = k * 60 + rnd.uniform(-20, 20)
+        pts, r = ["M0 0"], 0
+        while r < 46:
+            r += rnd.uniform(8, 14)
+            aa = math.radians(a + rnd.uniform(-14, 14))
+            pts.append(f"L{r * math.cos(aa):.1f} {r * math.sin(aa):.1f}")
+        cracks.append(f'<path d="{" ".join(pts)}" pathLength="100" stroke-dasharray="100" stroke="#ffffff" stroke-width="1" '
+                      f'fill="none" opacity=".55" {_at("grow", .5, D + 1.2 + k * .05)}/>')
+    back = [f'<g transform="translate(0,128)"><g class="drift" style="animation-duration:11s"><ellipse cx="200" rx="260" ry="18" fill="#b9a6d1" opacity=".16" filter="url(#soft)"/></g></g>',
+            f'<g transform="translate(0,140)"><g class="drift" style="animation-duration:8s;animation-delay:-4s"><ellipse cx="620" rx="280" ry="16" fill="#b9a6d1" opacity=".14" filter="url(#soft)"/></g></g>']
+    front = [f'<g transform="translate(764,50)">{"".join(cracks)}</g>',
+             f'<text x="16" y="22" font-family="{MONO}" font-size="11" fill="#ff4d5e" class="segv">Segmentation fault (core dumped)</text>',
+             _walker("🐈‍⬛", 30, 132, 12, 3, "bob", .45)]
+    css = WALK_CSS + f"""
+.drift{{animation:drift {SINE} infinite alternate}}
+.segv{{animation:segv 5s steps(1) infinite}}
+@keyframes drift{{from{{transform:translateX(-50px)}}to{{transform:translateX(50px)}}}}
+@keyframes segv{{0%,60%{{opacity:0}}61%,64%{{opacity:1}}65%,67%{{opacity:0}}68%,90%{{opacity:1}}91%,100%{{opacity:0}}}}
+"""
+    return back, front, css
+
+
+def _egg(color, band, rnd):
+    zig = " ".join(f"L{-9 + k * 3:.0f} {(-1 if k % 2 else 2)}" for k in range(7))
+    return (f'<ellipse cy="-12" rx="9.5" ry="12.5" fill="{color}"/>'
+            f'<path d="M-9 0 {zig}" transform="translate(0,-12)" stroke="{band}" stroke-width="2" fill="none"/>'
+            f'<circle cx="-3" cy="-17" r="1.6" fill="#ffffff" opacity=".8"/><circle cx="4" cy="-7" r="1.4" fill="{band}"/>')
+
+
+def _sc_pascoa(f, rnd, D):
+    back = ['<path d="M0 136 Q60 128 120 136 T240 134 T420 138 T620 134 T830 136 V150 H0Z" fill="#2f6b3a" opacity=".9"/>']
+    colors = [("#ffb3d9", "#ffffff"), ("#b5f5ff", "#ff8fc7"), ("#fff3a8", "#7cc8ff"), ("#c8b6ff", "#fff3a8"),
+              ("#b8f5c0", "#ff8fc7"), ("#ffd1a8", "#7c6cff")]
+    front = []
+    for i, x in enumerate((58, 104, 150, 680, 726, 772)):
+        c, b = colors[i]
+        chick = ""
+        if i == 2:
+            chick = f'<g class="peek">{_emoji("🐣", 18, 0, -10)}</g>'
+        front.append(f'<g transform="translate({x},140)">{chick}<g {_at("pop", .6, D + .5 + i * .14)}>'
+                     f'<g {_anim("wobble", rnd.uniform(1.6, 2.4), rnd.uniform(0, 2))}>{_egg(c, b, rnd)}</g></g></g>')
+    front.append(_walker("🐇", 22, 124, 10, 2, hop=-18, inner_dur=.6))
+    css = WALK_CSS + f"""
+.wobble{{animation:wobble {SINE} infinite alternate;transform-box:fill-box;transform-origin:bottom center}}
+.peek{{animation:peek 5s {OUT_BACK} infinite}}
+@keyframes wobble{{from{{transform:rotate(-7deg)}}to{{transform:rotate(7deg)}}}}
+@keyframes peek{{0%,40%{{transform:translateY(10px)}}50%,85%{{transform:translateY(-6px)}}95%,100%{{transform:translateY(10px)}}}}
+"""
+    return back, front, css
+
+
+def _gear(teeth, ro, ri, fill="#b8893b"):
+    pts = []
+    n = teeth * 4
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        r = ro if k % 4 in (0, 1) else ri
+        pts.append(f"{r * math.cos(a):.1f},{r * math.sin(a):.1f}")
+    return (f'<polygon points="{" ".join(pts)}" fill="{fill}" stroke="#6e4f1d" stroke-width="1"/>'
+            f'<circle r="{ri * .55:.1f}" fill="#2a1f35" stroke="#6e4f1d"/><circle r="{ri * .18:.1f}" fill="{fill}"/>')
+
+
+def _sc_ada_lovelace(f, rnd, D):
+    gears = [(70, 58, 12, 30, 24, 12, 1, "#c99a45"), (102, 90, 8, 21, 16, 8, -1, "#b8893b"),
+             (762, 54, 14, 34, 27, 14, -1, "#c99a45"), (727, 88, 8, 21, 16, 8, 1, "#a87d33")]
+    front = []
+    for x, y, t, ro, ri, period, sign, col in gears:
+        front.append(f'<g transform="translate({x},{y})"><g class="{"cw" if sign > 0 else "ccw"}" style="animation-duration:{period}s">'
+                     f'{_gear(t, ro, ri, col)}</g></g>')
+    terms = ["B₂ = 1/6", "B₄ = −1/30", "B₆ = 1/42", "B₈ = −1/30"]
+    for k, t in enumerate(terms):
+        front.append(f'<text x="{CX - 210 + k * 140}" y="140" font-family="{MONO}" font-size="11" fill="#e6c07b" text-anchor="middle" '
+                     f'opacity=".6" {_at("in", .8, D + 1 + k * .45)}>{t}</text>')
+    css = """
+.cw{animation:cw linear infinite}
+.ccw{animation:ccw linear infinite}
+@keyframes cw{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes ccw{from{transform:rotate(0)}to{transform:rotate(-360deg)}}
+"""
+    return [], front, css
+
+
+def _sc_turing(f, rnd, D):
+    abc = "ABCDEFGHIJKLMNOPQRSTUVWXYZA"
+    rotors = []
+    for j, (x, dur) in enumerate(((22, 3.9), (54, 9.1), (86, 15.6))):
+        strip = "".join(f'<text x="13" y="{24 + k * 20}" text-anchor="middle">{c}</text>' for k, c in enumerate(abc))
+        rotors.append(
+            f'<clipPath id="rw{j}"><rect x="{x}" y="46" width="26" height="22" rx="3"/></clipPath>'
+            f'<rect x="{x - 3}" y="34" width="32" height="46" rx="5" fill="#3b2f1c" stroke="#8a6d3b"/>'
+            f'<rect x="{x}" y="46" width="26" height="22" rx="3" fill="#efe6cf"/>'
+            f'<g clip-path="url(#rw{j})"><g transform="translate({x},38)" font-family="{MONO}" font-size="16" font-weight="700" fill="#2a2216">'
+            f'<g class="rot" style="animation-duration:{dur}s;animation-delay:-{rnd.uniform(0, dur):.1f}s">{strip}</g></g></g>')
+    lamps = []
+    for r, row in enumerate(("QWERTZUIO", "ASDFGHJK", "PYXCVBNML")):
+        for k, ch in enumerate(row):
+            x, y = 706 + k * 14 + (7 if r == 1 else 0), 50 + r * 18
+            lamps.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#2a2f38" stroke="#4a5262"/>'
+                         f'<circle cx="{x}" cy="{y}" r="6" fill="#ffd36b" {_anim("lamp", rnd.uniform(3, 7), rnd.uniform(0, 7))}/>'
+                         f'<text x="{x}" y="{y + 2.5}" font-family="{MONO}" font-size="7" fill="#11151c" text-anchor="middle">{ch}</text>')
+    front = ["".join(rotors), "".join(lamps)]
+    css = """
+.rot{animation:rot steps(26) infinite}
+.lamp{animation:lamp infinite;opacity:0}
+@keyframes rot{from{transform:translateY(0)}to{transform:translateY(-520px)}}
+@keyframes lamp{0%,100%{opacity:0}3%,10%{opacity:1}14%{opacity:0}}
+"""
+    return [], front, css
+
+
+def _rack(x, rnd):
+    out = [f'<rect x="{x}" y="28" width="70" height="104" rx="5" fill="#070b14" stroke="#3b4a66"/>']
+    for u in range(6):
+        y = 34 + u * 16
+        out.append(f'<rect x="{x + 5}" y="{y}" width="60" height="12" rx="2" fill="#111a2c" stroke="#26334d"/>')
+        for k in range(3):
+            c = rnd.choice(["#3ddc84", "#3ddc84", "#ffb020", "#4dc3ff"])
+            out.append(f'<circle cx="{x + 12 + k * 7}" cy="{y + 6}" r="1.8" fill="{c}" {_anim("tw", rnd.uniform(.4, 2.2), rnd.uniform(0, 2))}/>')
+        out.append(f'<rect x="{x + 38}" y="{y + 4}" width="22" height="4" rx="1" fill="#1f2b44"/>'
+                   f'<rect x="{x + 38}" y="{y + 4}" width="22" height="4" rx="1" fill="#4dc3ff" opacity=".7" '
+                   f'class="act" style="animation-duration:{rnd.uniform(.8, 2):.2f}s;animation-delay:-{rnd.uniform(0, 2):.2f}s"/>')
+    return "".join(out)
+
+
+def _sc_sysadmin(f, rnd, D):
+    packets = []
+    for k in range(5):
+        rtl = k % 2
+        packets.append(f'<rect y="-2" width="8" height="4" rx="1" fill="{"#7cff9b" if rtl else "#7ee0ff"}" '
+                       f'class="{"pktl" if rtl else "pktr"}" style="animation-duration:{rnd.uniform(2.6, 3.6):.2f}s;animation-delay:-{rnd.uniform(0, 3):.2f}s"/>')
+    front = [_rack(18, rnd), _rack(W - 88, rnd),
+             f'<line x1="88" x2="{W - 88}" y1="124" y2="124" stroke="#3b4a66" stroke-dasharray="3 5"/>',
+             f'<g transform="translate(0,124)">{"".join(packets)}</g>',
+             f'<text x="{CX}" y="142" font-family="{MONO}" font-size="11" fill="#7ee0ff" text-anchor="middle" opacity=".75" class="in">'
+             f'$ uptime → up 4242 days, 0 incidents<tspan class="cur2">▋</tspan></text>']
+    css = """
+.act{animation:act steps(4) infinite;transform-box:fill-box;transform-origin:left center}
+.pktr{animation:pktr linear infinite}
+.pktl{animation:pktl linear infinite}
+.cur2{animation:cur2 1s steps(1) infinite}
+@keyframes act{from{transform:scaleX(.1)}to{transform:scaleX(1)}}
+@keyframes pktr{from{transform:translateX(90px)}to{transform:translateX(734px)}}
+@keyframes pktl{from{transform:translateX(734px)}to{transform:translateX(90px)}}
+@keyframes cur2{50%{fill-opacity:0}}
+"""
+    return [], front, css
+
+
+def _sc_backup_day(f, rnd, D):
+    db = ('<g transform="translate(762,0)">'
+          '<path d="M-30 46 V104 A30 9 0 0 0 30 104 V46" fill="#0f5566" stroke="#5eead4" stroke-width="1.5"/>'
+          '<path d="M-30 66 A30 9 0 0 0 30 66 M-30 86 A30 9 0 0 0 30 86" fill="none" stroke="#5eead4" stroke-width="1.5" opacity=".6"/>'
+          '<ellipse cy="46" rx="30" ry="9" fill="#167a8e" stroke="#5eead4" stroke-width="1.5"/>'
+          '<circle cx="20" cy="76" r="2" fill="#7cff9b" class="tw" style="animation-duration:.8s"/>'
+          '<circle cx="20" cy="96" r="2" fill="#7cff9b" class="tw" style="animation-duration:1.3s"/>'
+          f'<rect x="-30" y="122" width="60" height="5" rx="2.5" fill="#ffffff" opacity=".15"/>'
+          f'<rect x="-30" y="122" width="60" height="5" rx="2.5" fill="#5eead4" class="bk"/>'
+          f'<g transform="translate(0,26)"><g class="ok">{_emoji("✅", 16)}</g></g></g>')
+    files = []
+    for k, ch in enumerate(["📄", "🖼️", "📁", "🎵"]):
+        files.append(f'<g transform="translate(58,94)"><g class="fx" style="animation-delay:{-k * 1.5:.1f}s">'
+                     f'<g class="fy" style="animation-delay:{-k * 1.5:.1f}s">{_emoji(ch, 16)}</g></g></g>')
+    front = [_emoji("💻", 32, 52, 108), *files, db]
+    css = f"""
+.fx{{animation:fx 6s {SINE} infinite}}
+.fy{{animation:fy 6s infinite}}
+.bk{{animation:bk 6s {OUT} infinite;transform-box:fill-box;transform-origin:left center}}
+.ok{{animation:ok 6s {OUT_BACK} infinite;transform-box:fill-box;transform-origin:center}}
+@keyframes fx{{0%{{transform:translateX(0);opacity:0}}5%{{opacity:1}}60%{{transform:translateX(704px);opacity:1}}66%,100%{{transform:translateX(704px);opacity:0}}}}
+@keyframes fy{{0%{{transform:translateY(0) scale(1);animation-timing-function:{OUT}}}30%{{transform:translateY(-78px) scale(1.1);animation-timing-function:{IN}}}60%,100%{{transform:translateY(-44px) scale(.5)}}}}
+@keyframes bk{{0%{{transform:scaleX(0)}}85%,92%{{transform:scaleX(1)}}100%{{transform:scaleX(0)}}}}
+@keyframes ok{{0%,84%{{transform:scale(0);opacity:0}}88%,96%{{transform:scale(1);opacity:1}}100%{{transform:scale(0);opacity:0}}}}
+"""
+    return [], front, css
+
+
+def _kite(x, y, col, col2, d):
+    tail = "M0 26 q-6 8 0 16 t0 16 t0 16 t0 16"
+    bows = "".join(f'<path d="M-4 {30 + k * 16} L4 {34 + k * 16} M4 {30 + k * 16} L-4 {34 + k * 16}" stroke="{col2}" stroke-width="2.5"/>' for k in range(4))
+    return (f'<g transform="translate({x},{y})"><g {_anim("kite", 2.8, d)}>'
+            f'<line x1="0" y1="26" x2="{-40 if x < CX else 40}" y2="140" stroke="#ffffff" stroke-width=".7" opacity=".6"/>'
+            f'<g {_anim("tail", 1.1, d)}><path d="{tail}" stroke="#ffffff" stroke-width="1" fill="none" opacity=".8"/>{bows}</g>'
+            f'<polygon points="0,-24 17,0 0,26 -17,0" fill="{col}"/><polygon points="0,-24 17,0 0,0" fill="{col2}" opacity=".85"/>'
+            f'<line x1="0" y1="-24" x2="0" y2="26" stroke="#ffffff" stroke-width="1" opacity=".7"/>'
+            f'<line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1" opacity=".7"/></g></g>')
+
+
+def _sc_criancas(f, rnd, D):
+    clouds = []
+    for x, y, s, dur in ((180, 26, 1, 14), (640, 20, .8, 11), (440, 132, .7, 17)):
+        clouds.append(f'<g transform="translate({x},{y}) scale({s})"><g class="drift" style="animation-duration:{dur}s">'
+                      f'<ellipse rx="34" ry="10" fill="#ffffff" opacity=".28"/><ellipse cx="-12" cy="-7" rx="16" ry="9" fill="#ffffff" opacity=".28"/>'
+                      f'<ellipse cx="12" cy="-6" rx="14" ry="8" fill="#ffffff" opacity=".28"/></g></g>')
+    bubbles = []
+    for _ in range(8):
+        r = rnd.uniform(5, 12)
+        x = rnd.choice([rnd.uniform(20, 180), rnd.uniform(650, 810)])
+        bubbles.append(f'<g transform="translate({x:.0f},0)"><g {_anim("sway", rnd.uniform(2, 3.4), rnd.uniform(0, 3))}>'
+                       f'<g {_anim("bubble", rnd.uniform(5, 8), rnd.uniform(0, 8))}>'
+                       f'<circle r="{r:.1f}" fill="#ffffff" fill-opacity=".1" stroke="#ffffff" stroke-opacity=".75" stroke-width="1.2"/>'
+                       f'<circle cx="{-r * .35:.1f}" cy="{-r * .35:.1f}" r="{r * .22:.1f}" fill="#ffffff" opacity=".8"/></g></g></g>')
+    back = clouds
+    front = [_kite(92, 44, "#ff5e7e", "#ffe14d", 0), _kite(742, 40, "#7cff9b", "#4dc3ff", 1.2), *bubbles]
+    css = f"""
+.drift{{animation:drift {SINE} infinite alternate}}
+.kite{{animation:kite {SINE} infinite alternate;transform-box:fill-box;transform-origin:center}}
+.tail{{animation:tail {SINE} infinite alternate;transform-box:fill-box;transform-origin:top center}}
+.bubble{{animation:bubble {SINE} infinite}}
+@keyframes drift{{from{{transform:translateX(-40px)}}to{{transform:translateX(40px)}}}}
+@keyframes kite{{from{{transform:rotate(-10deg) translateY(-5px)}}to{{transform:rotate(10deg) translateY(5px)}}}}
+@keyframes tail{{from{{transform:rotate(-12deg)}}to{{transform:rotate(12deg)}}}}
+@keyframes bubble{{0%{{transform:translateY(170px) scale(1);opacity:0}}10%{{opacity:1}}85%{{transform:translateY(10px) scale(1);opacity:1}}100%{{transform:translateY(0) scale(1.5);opacity:0}}}}
+"""
+    return back, front, css
+
+
+def _sc_namorados(f, rnd, D):
+    period = 7
+    main = f'<path d="M40 136 H{W - 40}" pathLength="100" stroke-dasharray="100" stroke="#ff6fa8" stroke-width="3" fill="none" class="gdraw"/>'
+    branch = ('<path d="M120 136 C150 136 150 118 182 118 H362 C394 118 400 136 432 136" pathLength="100" stroke-dasharray="100" '
+              'stroke="#c77dff" stroke-width="3" fill="none" class="gdraw2"/>')
+    commits = []
+    for x, y, c in ((80, 136, "#ff6fa8"), (200, 136, "#ff6fa8"), (230, 118, "#c77dff"), (310, 118, "#c77dff"),
+                    (320, 136, "#ff6fa8"), (560, 136, "#ff6fa8"), (680, 136, "#ff6fa8"), (780, 136, "#ff6fa8")):
+        commits.append(f'<circle cx="{x}" cy="{y}" r="4.5" fill="#2a0a1f" stroke="{c}" stroke-width="2.5" class="cm" '
+                       f'style="animation-delay:{x / W * period * .55:.2f}s"/>')
+    heart = (f'<g transform="translate(432,136)"><g class="cm" style="animation-delay:{432 / W * period * .55 + .2:.2f}s;transform-box:fill-box;transform-origin:center">'
+             f'<g class="lub" style="animation-duration:1.2s">{_emoji("❤️", 20)}</g></g></g>')
+    front = [main, branch, *commits, heart,
+             f'<text x="80" y="152" font-family="{MONO}" font-size="9" fill="#ff6fa8" opacity=".7" text-anchor="middle" class="in">main</text>']
+    css = f"""
+.gdraw,.gdraw2{{animation:gdraw {period}s {SINE} infinite}}
+.cm{{animation:cm {period}s {OUT_BACK} infinite;opacity:0}}
+@keyframes gdraw{{0%{{stroke-dashoffset:100;opacity:1}}55%,88%{{stroke-dashoffset:0;opacity:1}}96%,100%{{stroke-dashoffset:0;opacity:0}}}}
+@keyframes cm{{0%{{opacity:0}}3%,{88 - 1:.0f}%{{opacity:1}}{96 - 1:.0f}%,100%{{opacity:0}}}}
+"""
+    return [], front, css
+
+
+def _sc_leap_day(f, rnd, D):
+    cal = (f'<g transform="translate(26,34)"><rect width="74" height="80" rx="7" fill="#f4f8ff"/>'
+           f'<rect width="74" height="22" rx="7" fill="#ff5e5e"/><rect y="14" width="74" height="8" fill="#ff5e5e"/>'
+           f'<text x="37" y="16" font-family="{FONT}" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">FEB</text>'
+           f'<g class="page"><text x="37" y="66" font-family="{FONT}" font-size="38" font-weight="900" fill="#1e3a5f" text-anchor="middle" class="n28">28</text>'
+           f'<text x="37" y="66" font-family="{FONT}" font-size="38" font-weight="900" fill="#ff5e5e" text-anchor="middle" class="n29">29</text></g></g>')
+    code = (f'<text x="{CX}" y="20" font-family="{MONO}" font-size="10" fill="#9ad1ff" opacity=".5" text-anchor="middle" class="in">'
+            f'year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)</text>')
+    front = [cal, code, _walker("🐸", 24, 138, 9, 1, hop=-14, inner_dur=.7, rtl=False)]
+    css = WALK_CSS + f"""
+.page{{animation:page 6s {SINE} infinite;transform-box:fill-box;transform-origin:center}}
+.n28{{animation:n28 6s steps(1) infinite}}
+.n29{{animation:n29 6s steps(1) infinite}}
+@keyframes page{{0%,36%{{transform:scaleY(1)}}42%{{transform:scaleY(0)}}48%,86%{{transform:scaleY(1)}}92%{{transform:scaleY(0)}}98%,100%{{transform:scaleY(1)}}}}
+@keyframes n28{{0%{{opacity:1}}42%{{opacity:0}}92%{{opacity:1}}}}
+@keyframes n29{{0%{{opacity:0}}42%{{opacity:1}}92%{{opacity:0}}}}
+"""
+    return [], front, css
+
+
+def _sc_linux(f, rnd, D):
+    lines = ["Linux version 0.01", "[  OK  ] Mounted /", "[  OK  ] Started udev", "[  OK  ] Reached target Network",
+             "[  OK  ] Started OpenSSH", "[  OK  ] Started cron", "[  OK  ] Started containerd", "[  OK  ] Reached target Multi-User",
+             "login: _"]
+    lh = 11
+    ok = '<tspan fill="#3ddc84">OK</tspan>'
+    txt = "".join(f'<text x="8" y="{lh * (k + 1)}" fill="{"#ffcc00" if k in (0, len(lines) - 1) else "#d0d0d0"}">'
+                  f'{_esc(l).replace("OK", ok)}</text>' for k, l in enumerate(lines))
+    term = (f'<g transform="translate(14,34)"><rect width="164" height="82" rx="6" fill="#050505" stroke="#444"/>'
+            f'<clipPath id="tl"><rect x="2" y="2" width="160" height="78"/></clipPath>'
+            f'<g clip-path="url(#tl)" font-family="{MONO}" font-size="8.5"><g class="boot">{txt}</g></g></g>')
+    front = [term, _walker("🐧", 22, 136, 14, 5, "waddle", .35, rtl=True),
+             f'<g transform="translate(772,80)"><g class="pop"><g class="float">{_emoji("🎂", 34)}</g></g></g>']
+    n = len(lines)
+    css = WALK_CSS + f"""
+.boot{{animation:boot 9s steps({n}) infinite}}
+@keyframes boot{{0%{{transform:translateY({lh * n + 10}px)}}75%,100%{{transform:translateY({10 - lh * (n - 6)}px)}}}}
+"""
+    return [], front, css
+
+
+def _flower(x, delay, char):
+    return (f'<g transform="translate({x},{H - 2})"><g {_anim("sprsway", 3.2, delay)}>'
+            f'<path d="M0 0 C-3 -12 5 -22 0 -38" stroke="#7bd389" stroke-width="3" fill="none" stroke-linecap="round" '
+            f'pathLength="100" stroke-dasharray="100" {_at("grow", 1.2, .5 + delay)}/>'
+            f'<g transform="translate(1,-18) rotate(-30)"><ellipse cx="8" rx="8" ry="3.5" fill="#9be564" {_at("leaf", .5, 1.3 + delay)}/></g>'
+            f'<g transform="translate(0,-44)"><g {_at("pop", .6, 1.5 + delay)}>{_emoji(char, 20)}</g></g></g></g>')
+
+
+def _sc_mulher(f, rnd, D):
+    front = [_flower(x, d, c) for x, d, c in ((50, 0, "🌷"), (96, .4, "🌸"), (142, .8, "🌷"),
+                                             (688, .2, "🌸"), (734, .6, "🌷"), (780, 1.0, "🌸"))]
+    css = f"""
+.sprsway{{animation:sprsway {SINE} infinite alternate;transform-box:fill-box;transform-origin:bottom center}}
+.leaf{{animation-name:pop;animation-timing-function:{OUT_BACK};animation-fill-mode:both;transform-box:fill-box;transform-origin:left center}}
+@keyframes sprsway{{from{{transform:rotate(-5deg)}}to{{transform:rotate(5deg)}}}}
+"""
+    return [], front, css
+
+
+def _sc_pirate(f, rnd, D):
+    def wave(y, amp, color, op):
+        d = f"M0 {y} " + "".join(f"q25 {-amp} 50 0 t50 0 " for _ in range(18)) + f"V{H} H0Z"
+        return f'<path d="{d}" fill="{color}" opacity="{op}"/>'
+    back = [f'<g class="sea" style="animation-duration:6s">{wave(128, 7, "#0b6a84", .7)}</g>']
+    trail = []
+    pts = [(706, 34), (722, 46), (716, 60), (734, 68), (752, 62), (766, 50)]
+    for k, (x, y) in enumerate(pts):
+        trail.append(f'<circle cx="{x}" cy="{y}" r="2" fill="#8b4513" class="dotp" style="animation-delay:{k * .35:.2f}s"/>')
+    mp = (f'<g transform="rotate(-4 750 52)"><rect x="692" y="20" width="118" height="66" rx="4" fill="#e8d3a2" stroke="#b08a4e"/>'
+          f'{"".join(trail)}'
+          f'<g transform="translate(784,42)"><g class="xm" style="animation-delay:{len(pts) * .35:.2f}s">'
+          f'<path d="M-6 -6 L6 6 M6 -6 L-6 6" stroke="#d62828" stroke-width="3" stroke-linecap="round"/></g></g></g>')
+    front = [mp,
+             f'<g transform="translate(0,124)"><g class="sail"><g class="rock">{_emoji("⛵", 30)}</g></g></g>',
+             f'<g class="sea" style="animation-duration:4s;animation-direction:reverse">{wave(136, 6, "#0e86a4", .85)}</g>',
+             f'<g transform="translate(44,48)"><g {_anim("bob", 1.6, 0)}><g {_anim("flap", .3, 0)}>{_emoji("🦜", 26)}</g></g></g>']
+    css = f"""
+.sea{{animation-name:sea;animation-timing-function:linear;animation-iteration-count:infinite}}
+.sail{{animation:sail 24s {SINE} infinite alternate}}
+.rock{{animation:rock 2.4s {SINE} infinite alternate;transform-box:fill-box;transform-origin:bottom center}}
+.dotp{{animation:dotp 6s {OUT_BACK} infinite;opacity:0}}
+.xm{{animation:xm 6s {OUT_BACK} infinite;transform-box:fill-box;transform-origin:center;opacity:0}}
+@keyframes sea{{from{{transform:translateX(0)}}to{{transform:translateX(-100px)}}}}
+@keyframes sail{{from{{transform:translateX(180px)}}to{{transform:translateX(620px)}}}}
+@keyframes rock{{from{{transform:rotate(-7deg) translateY(-2px)}}to{{transform:rotate(6deg) translateY(2px)}}}}
+@keyframes dotp{{0%{{opacity:0}}4%,80%{{opacity:1}}90%,100%{{opacity:0}}}}
+@keyframes xm{{0%{{opacity:0;transform:scale(0)}}6%,70%{{opacity:1;transform:scale(1)}}80%,100%{{opacity:0;transform:scale(1)}}}}
+"""
+    return back, front, css
+
+
+def _sc_pride(f, rnd, D):
+    colors = ["#e40303", "#ff8c00", "#ffed00", "#008026", "#24408e", "#732982"]
+    front = []
+    for cx in (76, W - 76):
+        for k, c in enumerate(colors):
+            r = 62 - k * 7
+            front.append(f'<path d="M{cx - r} {H + 4} A{r} {r} 0 0 1 {cx + r} {H + 4}" pathLength="100" stroke-dasharray="100" '
+                         f'stroke="{c}" stroke-width="7" fill="none" {_at("grow", 1.1, .3 + k * .12)}/>')
+        front.append(f'<g transform="translate({cx},{H - 18})"><g {_at("pop", .6, D + .8)}><g class="float">{_emoji("✨", 18)}</g></g></g>')
+    return [], front, ""
+
+
+def _sc_stars(f, rnd, D):
+    n = f["stars"]
+    digits = str(n)
+    dh = 26
+    cols = []
+    x0 = 52
+    for j, dch in enumerate(digits):
+        cycles = len(digits) - j
+        seq = "0123456789" * cycles + "".join(str(i) for i in range(int(dch) + 1))
+        strip = "".join(f'<text x="0" y="{(k + 1) * dh - 6}" text-anchor="middle">{c}</text>' for k, c in enumerate(seq))
+        x = x0 + j * 20
+        cols.append(f'<clipPath id="od{j}"><rect x="{x - 10}" y="52" width="20" height="{dh}"/></clipPath>'
+                    f'<g clip-path="url(#od{j})"><g transform="translate({x},52)" font-family="{MONO}" font-size="22" font-weight="800" fill="#ffd84d">'
+                    f'<g class="odo" style="--to:{-(len(seq) - 1) * dh}px;animation-duration:{2.2 + j * .5:.1f}s;animation-delay:{D + .3:.2f}s">'
+                    f'{strip}</g></g></g>')
+    w = 20 * len(digits) + 34
+    box = (f'<rect x="16" y="46" width="{w + 6}" height="38" rx="8" fill="#0a1024" stroke="#ffd84d" stroke-opacity=".5"/>'
+           f'{_emoji("⭐", 20, 31, 66)}')
+    front = [box, *cols, f'<g transform="translate(772,78)"><g class="pop"><g class="float">{_emoji("🏆", 36)}</g></g></g>']
+    css = f"""
+.odo{{animation-name:odo;animation-timing-function:{OUT};animation-fill-mode:both}}
+@keyframes odo{{from{{transform:translateY(0)}}to{{transform:translateY(var(--to))}}}}
+"""
+    return [], front, css
+
+
+def _cake(x, y, blow=True):
+    """Bolo com três velas: as chamas tremem, apagam com um sopro e a fumaça sobe."""
+    out = [f'<g transform="translate({x},{y})">',
+           '<rect x="-34" y="-8" width="68" height="30" rx="5" fill="#ff8fc7"/>',
+           '<path d="M-34 0 q8.5 8 17 0 t17 0 t17 0 t17 0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>',
+           '<rect x="-40" y="20" width="80" height="6" rx="3" fill="#e6e6f0"/>']
+    for k, cx in enumerate((-18, 0, 18)):
+        out.append(f'<rect x="{cx - 2.5}" y="-26" width="5" height="18" rx="1.5" fill="{["#6ee7f9", "#ffd166", "#b388ff"][k]}"/>')
+        out.append(f'<g transform="translate({cx},-30)"><g class="flame" style="animation-delay:-{k * .13:.2f}s">'
+                   f'<path d="M0 -9 C4 -4 4 1 0 2 C-4 1 -4 -4 0 -9Z" fill="#ffb020"/><path d="M0 -5 C2 -2 2 1 0 1.5 C-2 1 -2 -2 0 -5Z" fill="#fff3a8"/></g>'
+                   f'<circle r="3" fill="#cfcfe0" class="smoke" style="animation-delay:{k * .08:.2f}s"/></g>')
+    out.append('</g>')
+    return "".join(out)
+
+
+CAKE_CSS = f"""
+.flame{{animation:flame 6s {SINE} infinite;transform-box:fill-box;transform-origin:bottom center}}
+.smoke{{animation:smoke 6s {OUT} infinite;opacity:0}}
+@keyframes flame{{0%,62%{{transform:scale(1,1);opacity:1}}6%,18%,30%,42%,54%{{transform:scale(.9,1.12)}}12%,24%,36%,48%,60%{{transform:scale(1.08,.92)}}66%,90%{{transform:scale(.2,.2);opacity:0}}100%{{transform:scale(1,1);opacity:1}}}}
+@keyframes smoke{{0%,64%{{transform:translateY(0) scale(.6);opacity:0}}68%{{opacity:.7}}90%,100%{{transform:translateY(-34px) scale(2.2);opacity:0}}}}
+"""
+
+
+def _balloon(x, color, dur, delay):
+    return (f'<g transform="translate({x},0)"><g {_anim("sway", 3.2, delay % 3)}><g {_anim("rise", dur, delay)}>'
+            f'<path d="M0 22 q-4 8 2 16 t-2 16" stroke="#ffffff" stroke-width=".8" fill="none" opacity=".7"/>'
+            f'<ellipse rx="12" ry="15" fill="{color}"/><path d="M-3 15 L3 15 L0 20Z" fill="{color}"/>'
+            f'<ellipse cx="-4" cy="-6" rx="3" ry="5" fill="#ffffff" opacity=".35"/></g></g></g>')
+
+
+def _sc_aniversario(f, rnd, D):
+    front = [_cake(92, 112), _balloon(720, "#ff6fa8", 9, 1), _balloon(762, "#6ee7f9", 11, 6), _balloon(800, "#ffd166", 10, 3),
+             _balloon(40, "#b388ff", 12, 8)]
+    return [], front, CAKE_CSS
+
+
+def _sc_delfus(f, rnd, D):
+    shield = ('<path d="M0 -34 L28 -24 V2 C28 20 14 30 0 36 C-14 30 -28 20 -28 2 V-24Z" fill="#1f3c88" stroke="#8ab4ff" stroke-width="2.5"/>'
+              '<path d="M-11 0 L-3 9 L13 -9" fill="none" stroke="#7cff9b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="check"/>')
+    scan = '<rect x="-30" y="-2" width="60" height="3" fill="#8ab4ff" opacity=".7" class="scan"/>'
+    msgs = []
+    for k, (txt, y) in enumerate((("free nitro 🎁 click here", 34), ("@everyone claim your airdrop", 66), ("steam gift → bit.ly/…", 98))):
+        msgs.append(f'<g transform="translate(624,{y})"><g class="msg" style="animation-delay:{k * 1.3:.1f}s">'
+                    f'<rect width="190" height="22" rx="6" fill="#0d1b3d" stroke="#3b5bab"/>'
+                    f'<text x="10" y="15" font-family="{MONO}" font-size="10" fill="#c9d6ff">{_esc(txt)}</text>'
+                    f'<g transform="translate(176,11)"><g class="xban" style="animation-delay:{k * 1.3:.1f}s">{_emoji("⛔", 13)}</g></g></g></g>')
+    front = [f'<g transform="translate(86,70)"><g class="lub" style="animation-duration:2.4s">{shield}</g>'
+             f'<clipPath id="shc"><path d="M0 -34 L28 -24 V2 C28 20 14 30 0 36 C-14 30 -28 20 -28 2 V-24Z"/></clipPath>'
+             f'<g clip-path="url(#shc)">{scan}</g></g>',
+             *msgs]
+    css = f"""
+.scan{{animation:scan 2.4s {SINE} infinite alternate}}
+.check{{stroke-dasharray:40;animation:chk 4s {OUT} infinite}}
+.msg{{animation:msg 4s {OUT} infinite;opacity:0}}
+.xban{{animation:xban 4s {OUT_BACK} infinite;transform-box:fill-box;transform-origin:center;opacity:0}}
+@keyframes scan{{from{{transform:translateY(-30px)}}to{{transform:translateY(30px)}}}}
+@keyframes chk{{0%{{stroke-dashoffset:40}}30%,90%{{stroke-dashoffset:0}}100%{{stroke-dashoffset:40}}}}
+@keyframes msg{{0%{{opacity:0;transform:translateX(30px)}}10%,45%{{opacity:1;transform:translateX(0)}}60%,100%{{opacity:0;transform:translateX(0)}}}}
+@keyframes xban{{0%,22%{{opacity:0;transform:scale(0)}}30%,45%{{opacity:1;transform:scale(1)}}60%,100%{{opacity:0;transform:scale(1)}}}}
+"""
+    return [], front, css
+
+
 SCENES = {
+    "aniversario": _sc_aniversario, "delfus": _sc_delfus,
+    "sexta_13": _sc_sexta_13, "pascoa": _sc_pascoa, "ada_lovelace": _sc_ada_lovelace, "turing": _sc_turing,
+    "sysadmin": _sc_sysadmin, "backup_day": _sc_backup_day, "criancas": _sc_criancas, "namorados": _sc_namorados,
+    "leap_day": _sc_leap_day, "linux": _sc_linux, "mulher": _sc_mulher, "pirate": _sc_pirate, "pride": _sc_pride,
+    **{f"stars_{n}": _sc_stars for n in STAR_MILESTONES},
     "halloween": _sc_halloween, "natal": _sc_natal, "ano_novo": _sc_ano_novo, "programador": _sc_programador,
     "independencia": _sc_independencia, "carnaval": _sc_carnaval, "sao_joao": _sc_sao_joao, "star_wars": _sc_star_wars,
     "pi_day": _sc_pi_day, "grace_hopper": _sc_grace_hopper, "video_game_day": _sc_video_game_day,
@@ -741,6 +1294,7 @@ def banner_svg(key: str) -> str:
 <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe259"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
 <filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="soft" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="10"/></filter>
 <clipPath id="r"><rect width="{W}" height="{H}" rx="14"/></clipPath>
 <clipPath id="hz"><rect width="{W}" height="114"/></clipPath>
 <clipPath id="tc">{clip}</clipPath>

@@ -16,6 +16,8 @@
 .lub{animation-name:beat;animation-timing-function:cubic-bezier(.37,0,.63,1);animation-iteration-count:infinite;transform-box:fill-box;transform-origin:center}
 .in{animation:in .9s cubic-bezier(.22,1,.36,1) both}
 .shift{animation:shift 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+.grow{animation-name:grow;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-fill-mode:both}
+@keyframes grow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 @keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(185px)}}
 @keyframes rise{from{transform:translateY(185px)}to{transform:translateY(-35px)}}
 @keyframes fly{from{transform:translateX(-80px)}to{transform:translateX(910px)}}
@@ -68,6 +70,7 @@
 <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe259"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
 <filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="soft" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="10"/></filter>
 <clipPath id="r"><rect width="830" height="150" rx="14"/></clipPath>
 <clipPath id="hz"><rect width="830" height="114"/></clipPath>
 <clipPath id="tc"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800">Happy Halloween</text></clipPath>

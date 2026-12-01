@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="150" viewBox="0 0 830 150" role="img" aria-label="Friday the 13th. Rule #1: never deploy on a Friday the 13th">
+<title>Friday the 13th. Rule #1: never deploy on a Friday the 13th</title>
+<style>
+.fall{animation:fall cubic-bezier(.37,0,.63,1) infinite}
+.rise{animation:rise cubic-bezier(.37,0,.63,1) infinite}
+.fly{animation:fly cubic-bezier(.37,0,.63,1) infinite}
+.bob{animation:bob cubic-bezier(.37,0,.63,1) infinite alternate}
+.sway{animation:sway cubic-bezier(.37,0,.63,1) infinite alternate}
+.tw{animation:tw cubic-bezier(.37,0,.63,1) infinite}
+.flap{animation:flap cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:center}
+.rocket{animation:rocket cubic-bezier(.22,1,.36,1) infinite}
+.burst{animation:burst cubic-bezier(.22,1,.36,1) infinite}
+.flag{animation:flag cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:top center}
+.float{animation:float 4.2s cubic-bezier(.37,0,.63,1) infinite alternate}
+.clink{animation:clink 1.6s cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.lub{animation-name:beat;animation-timing-function:cubic-bezier(.37,0,.63,1);animation-iteration-count:infinite;transform-box:fill-box;transform-origin:center}
+.in{animation:in .9s cubic-bezier(.22,1,.36,1) both}
+.shift{animation:shift 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+.grow{animation-name:grow;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-fill-mode:both}
+@keyframes grow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(185px)}}
+@keyframes rise{from{transform:translateY(185px)}to{transform:translateY(-35px)}}
+@keyframes fly{from{transform:translateX(-80px)}to{transform:translateX(910px)}}
+@keyframes bob{from{transform:translateY(-8px)}to{transform:translateY(8px)}}
+@keyframes sway{from{transform:translateX(-12px) rotate(-10deg)}to{transform:translateX(12px) rotate(10deg)}}
+@keyframes tw{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes flap{from{transform:scale(1,1)}to{transform:scale(1,.45)}}
+@keyframes rocket{0%{transform:translateY(var(--h));opacity:1}30%{transform:translateY(0);opacity:1}31%,100%{opacity:0}}
+@keyframes burst{0%,30%{transform:scale(0);opacity:0}31%{transform:scale(.15);opacity:1}75%{transform:translateY(4px) scale(1);opacity:.9}100%{transform:translateY(12px) scale(1.08);opacity:0}}
+@keyframes flag{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+@keyframes float{from{transform:translateY(-6px) rotate(-4deg)}to{transform:translateY(6px) rotate(4deg)}}
+@keyframes clink{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes shift{from{opacity:0}to{opacity:.55}}
+@keyframes hero{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoom{from{opacity:0;transform:scale(3)}to{opacity:1;transform:scale(1)}}
+@keyframes sub{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes chin{from{fill-opacity:0}to{fill-opacity:1}}
+@keyframes breathe{from{transform:scale(.985)}to{transform:scale(1.015)}}
+@keyframes beat{0%{transform:scale(1)}14%{transform:scale(1.07)}28%{transform:scale(1)}42%{transform:scale(1.04)}70%,100%{transform:scale(1)}}
+@keyframes flip{0%,78%{transform:scaleY(1)}84%,94%{transform:scaleY(-1)}100%{transform:scaleY(1)}}
+@keyframes tilt{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes flicker{0%,40%,44%,47%,100%{opacity:1}42%{opacity:.25}45%{opacity:.55}}
+@keyframes shine{0%{transform:translateX(-200px)}35%,100%{transform:translateX(1030px)}}
+@keyframes gA{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(-4px,1px)}90%{opacity:.9;transform:translate(3px,-1px)}93%{opacity:.9;transform:translate(-2px,0)}95%{opacity:0}}
+@keyframes gB{0%,86%,100%{opacity:0;transform:none}87%{opacity:.9;transform:translate(4px,-1px)}90%{opacity:.9;transform:translate(-3px,1px)}93%{opacity:.9;transform:translate(2px,0)}95%{opacity:0}}
+@keyframes jit{0%,86%,95%,100%{transform:none}88%{transform:skewX(-8deg)}91%{transform:skewX(6deg) translateX(2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.hero{animation:hero .8s cubic-bezier(.34,1.56,.64,1) 0.25s both;transform-box:view-box;transform-origin:415px 59px}
+.lp{animation:flicker 5s steps(1) 1.25s infinite;transform-box:view-box;transform-origin:415px 59px}
+.sub{animation:sub .6s cubic-bezier(.22,1,.36,1) 0.45s both}
+.pop{animation:pop .6s cubic-bezier(.34,1.56,.64,1) 0.65s both;transform-box:fill-box;transform-origin:center}
+.shine{animation:shine 6s cubic-bezier(.22,1,.36,1) 1.65s infinite}
+@keyframes wave{0%{fill:#ececec}50%{fill:#ffffff}100%{fill:#ececec}}
+
+.walkl{animation:walkl cubic-bezier(.37,0,.63,1) infinite}
+.walkr{animation:walkr cubic-bezier(.37,0,.63,1) infinite}
+.hop{animation-name:hop;animation-iteration-count:infinite}
+.waddle{animation:waddle cubic-bezier(.37,0,.63,1) infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+@keyframes walkl{from{transform:translateX(880px)}to{transform:translateX(-60px)}}
+@keyframes walkr{from{transform:translateX(-60px)}to{transform:translateX(880px)}}
+@keyframes waddle{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes hop{0%{transform:translateY(0);animation-timing-function:cubic-bezier(.22,1,.36,1)}50%{transform:translateY(var(--hop,-16px));animation-timing-function:cubic-bezier(.55,0,1,.45)}100%{transform:translateY(0)}}
+
+.drift{animation:drift cubic-bezier(.37,0,.63,1) infinite alternate}
+.segv{animation:segv 5s steps(1) infinite}
+@keyframes drift{from{transform:translateX(-50px)}to{transform:translateX(50px)}}
+@keyframes segv{0%,60%{opacity:0}61%,64%{opacity:1}65%,67%{opacity:0}68%,90%{opacity:1}91%,100%{opacity:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07070b"/><stop offset="1" stop-color="#1d1022"/></linearGradient>
+<linearGradient id="bg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07070b"/><stop offset="1" stop-color="#1d1022"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe259"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
+<filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="soft" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="10"/></filter>
+<clipPath id="r"><rect width="830" height="150" rx="14"/></clipPath>
+<clipPath id="hz"><rect width="830" height="114"/></clipPath>
+<clipPath id="tc"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800">Friday the 13th</text></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="830" height="150" fill="url(#bg)"/><rect width="830" height="150" fill="url(#bg2)" class="shift"/>
+<g class="in"><g transform="translate(0,128)"><g class="drift" style="animation-duration:11s"><ellipse cx="200" rx="260" ry="18" fill="#b9a6d1" opacity=".16" filter="url(#soft)"/></g></g><g transform="translate(0,140)"><g class="drift" style="animation-duration:8s;animation-delay:-4s"><ellipse cx="620" rx="280" ry="16" fill="#b9a6d1" opacity=".14" filter="url(#soft)"/></g></g></g>
+<g class="in"><g transform="translate(619,9)" opacity="0.31"><circle r="1.6" fill="#9d8fb0"/></g><g transform="translate(708,125)" opacity="0.28"><circle r="1.1" fill="#9d8fb0"/></g><g transform="translate(232,68)" opacity="0.29"><circle r="1.6" fill="#9d8fb0"/></g><g transform="translate(638,81)" opacity="0.29"><circle r="1.1" fill="#9d8fb0"/></g><g transform="translate(264,65)" opacity="0.25"><circle r="0.8" fill="#9d8fb0"/></g><g transform="translate(165,38)" opacity="0.24"><circle r="1.7" fill="#9d8fb0"/></g><g transform="translate(659,94)" opacity="0.40"><circle r="1.2" fill="#9d8fb0"/></g><g transform="translate(823,110)" opacity="0.26"><circle r="1.2" fill="#9d8fb0"/></g><g transform="translate(208,70)" opacity="0.32"><circle r="1.1" fill="#9d8fb0"/></g><g transform="translate(154,96)" opacity="0.30"><circle r="1.5" fill="#9d8fb0"/></g><g transform="translate(67,142)" opacity="0.17"><circle r="1.2" fill="#9d8fb0"/></g><g transform="translate(617,57)" opacity="0.34"><circle r="1.2" fill="#9d8fb0"/></g><g transform="translate(488,102)" opacity="0.32"><circle r="1.6" fill="#9d8fb0"/></g><g transform="translate(459,75)" opacity="0.44"><circle r="1.1" fill="#9d8fb0"/></g><g transform="translate(93,127)" opacity="0.41"><circle r="1.4" fill="#9d8fb0"/></g><g transform="translate(344,129)" opacity="0.34"><circle r="1.5" fill="#9d8fb0"/></g><g transform="translate(391,74)" opacity="0.16"><circle r="1.6" fill="#9d8fb0"/></g><g transform="translate(324,40)" opacity="0.30"><circle r="1.5" fill="#9d8fb0"/></g><g transform="translate(20,28)" opacity="0.32"><circle r="1.0" fill="#9d8fb0"/></g><g transform="translate(36,103)" opacity="0.25"><circle r="1.2" fill="#9d8fb0"/></g><g transform="translate(24,52)" opacity="0.39"><circle r="1.7" fill="#9d8fb0"/></g><g transform="translate(516,30)" opacity="0.41"><circle r="1.4" fill="#9d8fb0"/></g></g>
+<g class="in"><g transform="translate(0,38)" opacity="0.75"><g class="fly" style="animation-duration:15.65s;animation-delay:-8.35s"><g class="bob" style="animation-duration:1.22s;animation-delay:-0.40s"><g class="flap" style="animation-duration:0.17s;animation-delay:-0.04s"><text font-size="18" text-anchor="middle" dominant-baseline="middle">🦇</text></g></g></g></g><g transform="translate(0,52)" opacity="0.75"><g class="fly" style="animation-duration:12.35s;animation-delay:-8.19s"><g class="bob" style="animation-duration:1.04s;animation-delay:-0.68s"><g class="flap" style="animation-duration:0.18s;animation-delay:-0.03s"><text font-size="16" text-anchor="middle" dominant-baseline="middle">🦇</text></g></g></g></g></g>
+<g transform="translate(764,50)"><path d="M0 0 L11.0 2.9 L22.2 4.9 L30.0 13.9 L40.9 21.8" pathLength="100" stroke-dasharray="100" stroke="#ffffff" stroke-width="1" fill="none" opacity=".55" class="grow" style="animation-duration:0.50s;animation-delay:1.45s"/><path d="M0 0 L6.7 5.7 L13.2 10.9 L15.6 20.3 L26.0 26.9 L27.4 36.7 L36.3 41.3" pathLength="100" stroke-dasharray="100" stroke="#ffffff" stroke-width="1" fill="none" opacity=".55" class="grow" style="animation-duration:0.50s;animation-delay:1.50s"/><path d="M0 0 L-2.8 10.7 L-3.2 24.4 L-6.7 31.9 L-17.7 43.1" pathLength="100" stroke-dasharray="100" stroke="#ffffff" stroke-width="1" fill="none" opacity=".55" class="grow" style="animation-duration:0.50s;animation-delay:1.55s"/><path d="M0 0 L-10.3 -2.1 L-22.8 -7.6 L-33.3 -6.0 L-43.3 -9.6 L-56.8 -12.0" pathLength="100" stroke-dasharray="100" stroke="#ffffff" stroke-width="1" fill="none" opacity=".55" class="grow" style="animation-duration:0.50s;animation-delay:1.60s"/><path d="M0 0 L-4.8 -7.1 L-11.6 -15.5 L-22.3 -24.5 L-37.3 -22.7 L-48.6 -27.2" pathLength="100" stroke-dasharray="100" stroke="#ffffff" stroke-width="1" fill="none" opacity=".55" class="grow" style="animation-duration:0.50s;animation-delay:1.65s"/><path d="M0 0 L9.1 -6.0 L17.0 -15.0 L25.3 -20.7 L38.9 -25.1" pathLength="100" stroke-dasharray="100" stroke="#ffffff" stroke-width="1" fill="none" opacity=".55" class="grow" style="animation-duration:0.50s;animation-delay:1.70s"/></g><text x="16" y="22" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#ff4d5e" class="segv">Segmentation fault (core dumped)</text><g transform="translate(0,132)"><g class="walkl" style="animation-duration:12.00s;animation-delay:-3.00s"><g class="bob" style="animation-duration:0.45s;animation-delay:-0.00s"><text x="0" y="0" font-size="30" text-anchor="middle" dominant-baseline="middle">🐈‍⬛</text></g></g></g>
+
+<g class="hero"><g class="lp"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#00e5ff" opacity="0" style="animation:gA 4.5s steps(1) 2.2s infinite">Friday the 13th</text><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#ff2bd6" opacity="0" style="animation:gB 4.5s steps(1) 2.2s infinite">Friday the 13th</text><g style="animation:jit 4.5s steps(1) 2.2s infinite;transform-box:fill-box;transform-origin:center"><text x="415.0" y="71.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#ececec"><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.40s both">F</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.44s both">r</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.47s both">i</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.51s both">d</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.54s both">a</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.58s both">y</tspan> <tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.65s both">t</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.68s both">h</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.72s both">e</tspan> <tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.79s both">1</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.82s both">3</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.86s both">t</tspan><tspan style="animation:chin .5s cubic-bezier(.22,1,.36,1) 0.89s both">h</tspan></text></g>
+<g clip-path="url(#tc)"><g class="shine"><rect y="0" width="160" height="150" fill="url(#gl)" transform="skewX(-20)"/></g></g></g></g>
+<text class="sub" x="415.0" y="105.0" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#c9b8d6">Rule #1: never deploy on a Friday the 13th</text>
+</g></svg>
