@@ -69,6 +69,20 @@
       ]
     }
   ],
+  "volunteer": [
+    {
+      "organization": "Open source (various projects)",
+      "position": "Contributor",
+      "url": "https://github.com/goul4rt/goul4rt/blob/main/OPEN-SOURCE.md",
+      "summary": "Fixes sent to other people's open source projects when there is spare time, mostly small bugs with a test that fails before the change and passes after.",
+      "highlights": [
+        "Merged pull requests in OWASP, Tencent, Kivy, HoloViz and Bytebase projects, among others",
+        "OWASP/legacy2mcp: MySQL/MariaDB and SQLite dialects for the database adapter",
+        "msoedov/agentic_security, Paca-AI/paca, doobidoo/mcp-memory-service: bug fixes with tests",
+        "Tencent/AI-Infra-Guard: 9router version fingerprint"
+      ]
+    }
+  ],
   "education": [
     {
       "institution": "PUCPR",
@@ -231,6 +245,6 @@
     }
   ],
   "meta": {
-    "lastModified": "2026-11-30"
+    "lastModified": "2026-12-08"
   }
 }

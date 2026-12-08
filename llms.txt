@@ -22,6 +22,24 @@
 - [radar](https://github.com/goul4rt/radar): topic hub for RSS, X and Google News sources, served as RSS, JSON and MCP.
 - [content-takedown](https://github.com/goul4rt/content-takedown): agent skill with a content takedown runbook (DMCA, trademark, doxxing, NCII, deepfakes).
 
+## Open source contributions
+
+Contributes to other people's open source projects when there is spare time: mostly small fixes with a test that fails before the change and passes after, plus docs and adapters when a maintainer asks for them. Every merged pull request is listed at https://github.com/goul4rt/goul4rt/blob/main/OPEN-SOURCE.md (live search: https://github.com/search?q=author%3Agoul4rt+type%3Apr+is%3Amerged+-user%3Agoul4rt&type=pullrequests).
+
+Merged in, among others:
+
+- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): MySQL/MariaDB and SQLite dialects for the database adapter; reads the dialect from a create_engine() URL or a sqlite3 import during a repo scan.
+- [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): 9router version fingerprint.
+- [kivy/kivy](https://github.com/kivy/kivy): human-readable sizes for values of 1024 TB and above.
+- [holoviz/panel](https://github.com/holoviz/panel): integer and boolean header filters no longer coerce 1.5 and false.
+- [bytebase/dbhub](https://github.com/bytebase/dbhub): SQLite statement parsing and column nullability; case-insensitive Bearer auth scheme.
+- [msoedov/agentic_security](https://github.com/msoedov/agentic_security): probe placeholders filled in a single pass; non-ASCII letters kept intact in caesar and vigenere ciphers; report chart y-axis labels.
+- [Paca-AI/paca](https://github.com/Paca-AI/paca): llm_base_url honored for Anthropic agents; MCP search snippets kept on the match; Analyst deny statements.
+- [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service): analytics fixes for the tag-usage period, co-occurring tags and the activity heatmap.
+- [tw93/Mole](https://github.com/tw93/Mole), [poco-ai/Agentero](https://github.com/poco-ai/Agentero), [t8y2/dbx](https://github.com/t8y2/dbx), [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem), [dbcli/mycli](https://github.com/dbcli/mycli), [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks), [nolabs-ai/nono](https://github.com/nolabs-ai/nono), [samanhappy/mcphub](https://github.com/samanhappy/mcphub) and others.
+
+Prefers projects whose maintainers merge outside pull requests within days; skips repositories that require a CLA.
+
 ## Products
 
 - [Delfus](https://delfus.app): AI security bot for Discord communities, built and run solo. Anti-scam pipeline with OCR, perceptual hashing, LLM analysis and speech-to-text (3,000+ scams blocked in one month); an admin agent driven by plain-language requests through MCP tool calling, behind a deterministic policy guard; Node.js, PostgreSQL, Redis, BullMQ, sharding, LiteLLM with spend caps, Prometheus and Grafana. Running on 350+ servers with 1.29M+ members.
