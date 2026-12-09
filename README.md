@@ -1,16 +1,16 @@
+<p align="center"><img src="https://raw.githubusercontent.com/goul4rt/goul4rt/main/banners/grace_hopper.webp" alt="Happy Birthday, Grace Hopper. “The most dangerous phrase: we've always done it this way”" width="830" /></p>
+
 <div align="center">
 
 # Aroldo Barros
 
 **Senior Software Engineer · mobile security for banks · AI agents in production**
 
-<sub>🎄 16 days to Christmas Eve</sub>
-
 </div>
 
 ###
 
-<img align="right" height="120" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDhsNDM1YWt5OHYzbTVoamRyMW1kZzJncTJobXA2c2Q4Y2VpMXVnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/82nxC1u2BC8VU1wiZq/giphy.gif" alt="" />
+<img align="right" height="120" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDNwejljaXkzdzUya2JpMjllazY5M3p5cndoM3poeTJuNmtvOGh1NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l378eVk7KxCOuJfPO/giphy.gif" alt="" />
 
 I've been building web and mobile apps for seven years, most of them in fintech and banking. At NTT DATA I'm on the cybersecurity squad: liveness, app attestation and RASP in banking apps, security architecture for AI infrastructure, and an AI assistant in production built on MCP servers, hybrid RAG and an LLM gateway.
 
@@ -48,4 +48,10 @@ When I have time I send fixes to other open source projects. Merged in, among ot
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
 </picture>
+
+
+<div align="center">
+  <h3>👩‍💻 Grace Hopper Day 👩‍💻</h3>
+  <p>"The most dangerous phrase: We've always done it this way" 💡</p>
+</div>
 
