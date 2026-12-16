@@ -4,7 +4,7 @@
 
 **Senior Software Engineer · mobile security for banks · AI agents in production**
 
-<sub>🎄 9 days to Christmas Eve</sub>
+<sub>🎄 8 days to Christmas Eve</sub>
 
 </div>
 
