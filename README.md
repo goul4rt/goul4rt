@@ -4,6 +4,8 @@
 
 **Senior Software Engineer · mobile security for banks · AI agents in production**
 
+[ogoulart.dev](https://ogoulart.dev/en/) · [Delfus](https://ogoulart.dev/en/projects/delfus) · [lgpd-skills](https://ogoulart.dev/en/projects/lgpd-skills) · [Dublapédia](https://ogoulart.dev/en/projects/dublapedia)
+
 <sub>🎄 4 days to Christmas Eve</sub>
 
 </div>
