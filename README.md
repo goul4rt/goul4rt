@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/goul4rt/goul4rt/main/banners/natal.webp" alt="Merry Christmas. May your code compile and your bugs be few" width="830" /></p>
+
 <div align="center">
 
 # Aroldo Barros
@@ -6,13 +8,11 @@
 
 [ogoulart.dev](https://ogoulart.dev/en/) · [Delfus](https://ogoulart.dev/en/projects/delfus) · [lgpd-skills](https://ogoulart.dev/en/projects/lgpd-skills) · [Dublapédia](https://ogoulart.dev/en/projects/dublapedia)
 
-<sub>🎄 1 day to Christmas Eve</sub>
-
 </div>
 
 ###
 
-<img align="right" height="120" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDhsNDM1YWt5OHYzbTVoamRyMW1kZzJncTJobXA2c2Q4Y2VpMXVnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/82nxC1u2BC8VU1wiZq/giphy.gif" alt="" />
+<img align="right" height="120" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3RxMnpkOXFseGNrbXVtb3V6OGM5eHFlb2FyeDFvMDFqejExMGJzbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QaYqakQZPUdUv1YG2a/giphy.gif" alt="" />
 
 I've been building web and mobile apps for seven years, most of them in fintech and banking. At NTT DATA I'm on the cybersecurity squad: liveness, app attestation and RASP in banking apps, security architecture for AI infrastructure, and an AI assistant in production built on MCP servers, hybrid RAG and an LLM gateway.
 
@@ -50,4 +50,10 @@ When I have time I send fixes to other open source projects. Merged in, among ot
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
 </picture>
+
+
+<div align="center">
+  <h3>🎄 Merry Christmas! 🎄</h3>
+  <p>Wishing you clean code and successful deployments! 🎅</p>
+</div>
 
