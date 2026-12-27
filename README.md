@@ -6,7 +6,7 @@
 
 [ogoulart.dev](https://ogoulart.dev/en/) · [Delfus](https://ogoulart.dev/en/projects/delfus) · [lgpd-skills](https://ogoulart.dev/en/projects/lgpd-skills) · [Dublapédia](https://ogoulart.dev/en/projects/dublapedia)
 
-<sub>🎆 5 days to New Year's Eve</sub>
+<sub>🎆 4 days to New Year's Eve</sub>
 
 </div>
 
