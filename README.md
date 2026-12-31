@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/goul4rt/goul4rt/main/banners/ano_novo.webp" alt="Happy New Year. New year, new commits, new features" width="830" /></p>
+
 <div align="center">
 
 # Aroldo Barros
@@ -6,13 +8,11 @@
 
 [ogoulart.dev](https://ogoulart.dev/en/) · [Delfus](https://ogoulart.dev/en/projects/delfus) · [lgpd-skills](https://ogoulart.dev/en/projects/lgpd-skills) · [Dublapédia](https://ogoulart.dev/en/projects/dublapedia)
 
-<sub>🎆 1 day to New Year's Eve</sub>
-
 </div>
 
 ###
 
-<img align="right" height="120" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDhsNDM1YWt5OHYzbTVoamRyMW1kZzJncTJobXA2c2Q4Y2VpMXVnZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/82nxC1u2BC8VU1wiZq/giphy.gif" alt="" />
+<img align="right" height="120" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjIxNTBoN2lmaGZra2dlcGJhanNuaHg0aGYxNzU2ODR6emEwcnpmdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QMkPpxPDYY0fu/giphy.gif" alt="" />
 
 I've been building web and mobile apps for seven years, most of them in fintech and banking. At NTT DATA I'm on the cybersecurity squad: liveness, app attestation and RASP in banking apps, security architecture for AI infrastructure, and an AI assistant in production built on MCP servers, hybrid RAG and an LLM gateway.
 
@@ -50,4 +50,10 @@ When I have time I send fixes to other open source projects. Merged in, among ot
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man eating the contribution graph" src="https://raw.githubusercontent.com/goul4rt/goul4rt/output/pacman-contribution-graph.svg">
 </picture>
+
+
+<div align="center">
+  <h3>🎊 Happy New Year! 🎊</h3>
+  <p>Here's to another year of amazing code! 🚀</p>
+</div>
 
